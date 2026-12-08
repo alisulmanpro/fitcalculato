@@ -5,6 +5,11 @@ import PreFooter from "@/components/layout/PreFooter";
 import { getAllCategories } from "@/lib/categoryData";
 import { AppIcons } from "@/lib/icons";
 
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 export default function Home() {
 

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/join" },
   title: "Join FitCalculato — Get Notified About New Tools",
   description:
     "Sign up to be notified when new fitness and health calculators launch on FitCalculato. Free, no spam.",
