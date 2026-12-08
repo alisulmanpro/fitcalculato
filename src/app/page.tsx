@@ -1,4 +1,5 @@
-import { IoIosSearch, IoMdArrowForward } from "react-icons/io";
+import { IoMdArrowForward } from "react-icons/io";
+import HomeSearch from "@/components/HomeSearch";
 import Link from "next/link";
 import Image from "next/image";
 import PreFooter from "@/components/layout/PreFooter";
@@ -29,17 +30,7 @@ export default function Home() {
           <p className="max-w-2xl">
             Calculate your exact Zone 2 heart rate training zones, estimated VO2 max, and aerobic fitness age. Built using peer-reviewed physiological formulas to help fitness beginners optimize endurance safely without guesswork.
           </p>
-          <div
-            className="w-full max-w-2xl relative rounded-[14px] shadow-sm flex items-center focus-within:shadow-md transition-shadow group bg-[#f2f4f6] p-1">
-            <IoIosSearch className='text-3xl ml-2 text-slate-500' />
-            <input className="w-full bg-transparent border-none outline-none px-2 py-4 text-lg text-[#1C2333] placeholder:text-base"
-              placeholder="Search calculators (e.g., TDEE, 1RM, Macro)..."
-              type="text" />
-            <button
-              className="btn btn-primary h-12 px-6 rounded-xl transition-colors mx-1">
-              Calculate
-            </button>
-          </div>
+          <HomeSearch />
         </div>
       </section>
 
