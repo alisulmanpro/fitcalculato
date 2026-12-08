@@ -21,7 +21,7 @@ const faqs = [
   },
   {
     question: "What formula do you use for Zone 2 heart rate?",
-    answer: "We offer three formula options. The default is the Karvonen method (heart rate reserve based) — the most individualized approach. We also support the Tanaka formula (HRmax = 208 - 0.7 x age), and the traditional 220-minus-age formula.",
+    answer: "We estimate your maximum heart rate with the Tanaka formula (HRmax = 208 - 0.7 x age). Zone 2 is 60% to 70% of that number. If you add your resting heart rate, the calculator switches to the Karvonen method, where Zone 2 is 50% to 60% of your heart rate reserve.",
   },
   {
     question: "What is my Zone 2 heart rate?",
