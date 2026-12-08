@@ -12,9 +12,9 @@ This chart uses the **Tanaka formula**, 208 − (0.7 × age), which is the most 
 
 | 20 | 194 bpm | 116–136 bpm |
 | :---- | :---- | :---- |
-| 25 | 191 bpm | 114–133 bpm |
+| 25 | 191 bpm | 115–134 bpm |
 | 30 | 187 bpm | 112–131 bpm |
-| 35 | 184 bpm | 110–128 bpm |
+| 35 | 184 bpm | 110–129 bpm |
 | 40 | 180 bpm | 108–126 bpm |
 | 45 | 177 bpm | 106–124 bpm |
 | 50 | 173 bpm | 104–121 bpm |
@@ -22,7 +22,7 @@ This chart uses the **Tanaka formula**, 208 − (0.7 × age), which is the most 
 | 60 | 166 bpm | 100–116 bpm |
 | 65 | 163 bpm | 98–114 bpm |
 | 70 | 159 bpm | 95–111 bpm |
-| 75 | 156 bpm | 93–109 bpm |
+| 75 | 156 bpm | 94–109 bpm |
 | 80 | 152 bpm | 91–106 bpm |
 
 Want your exact number instead of the nearest row? Our [/calculators/zone-2-heart-rate-calculator](http:///calculators/zone-2-heart-rate-calculator) does the math instantly, down to your exact age.

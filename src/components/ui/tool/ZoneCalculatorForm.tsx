@@ -11,6 +11,7 @@ import {
     MdClose,
     MdLocalFireDepartment
 } from 'react-icons/md';
+import { trainingZones } from '@/lib/heartRate';
 
 interface ZoneData {
     zone: number;
@@ -32,14 +33,17 @@ export default function ZoneCalculatorForm() {
     const [value, setValue] = useState<{
         age: string;
         heartRate: string;
+        restingHR: string;
     }>({
         age: '',
-        heartRate: ''
+        heartRate: '',
+        restingHR: ''
     });
 
     const [submittedData, setSubmittedData] = useState<{
         age: number;
         heartRate: number;
+        restingHR?: number;
     } | null>(null);
 
     const handleChange = (e: ChangeEvent<HTMLInputElement>) => {
@@ -59,7 +63,8 @@ export default function ZoneCalculatorForm() {
 
         setSubmittedData({
             age: ageNum,
-            heartRate: hrNum || 0
+            heartRate: hrNum || 0,
+            restingHR: parseInt(value.restingHR, 10) || undefined
         });
         setIsCalculated(true);
 
@@ -75,17 +80,17 @@ export default function ZoneCalculatorForm() {
     // Calculate core metrics only based on submitted data
     const numericAge = submittedData ? submittedData.age : 25;
     const userHR = submittedData && submittedData.heartRate > 0 ? submittedData.heartRate : null;
-    const maxHR = 220 - numericAge;
+    const { maxHR, useKarvonen, zones: ranges } = trainingZones(numericAge, submittedData?.restingHR);
 
-    // 5 Training Zones definitions based on Max HR (Fox & Haskell standard)
+    // 5 Training Zones: Tanaka max HR, plus Karvonen when a resting HR is given
     const zones: ZoneData[] = [
         {
             zone: 1,
             feel: 'Easy',
             intensityName: 'Low (Active Recovery / Warm-up)',
-            percentage: '50% - 60%',
-            minBpm: Math.round(maxHR * 0.50),
-            maxBpm: Math.round(maxHR * 0.60),
+            percentage: ranges[0].percentage,
+            minBpm: ranges[0].minBpm,
+            maxBpm: ranges[0].maxBpm,
             color: '#38bdf8',
             badgeColor: 'badge-info',
             description: 'Comfortable, very light breathing. You can sing a song or talk smoothly.',
@@ -96,9 +101,9 @@ export default function ZoneCalculatorForm() {
             zone: 2,
             feel: 'Steady',
             intensityName: 'Moderate (Aerobic Base / Fat Burn)',
-            percentage: '60% - 70%',
-            minBpm: Math.round(maxHR * 0.60),
-            maxBpm: Math.round(maxHR * 0.70),
+            percentage: ranges[1].percentage,
+            minBpm: ranges[1].minBpm,
+            maxBpm: ranges[1].maxBpm,
             color: '#22c55e',
             badgeColor: 'badge-success',
             description: 'Comfortable conversational pace. You can speak full sentences without gasping.',
@@ -109,9 +114,9 @@ export default function ZoneCalculatorForm() {
             zone: 3,
             feel: 'Moderately Hard',
             intensityName: 'Moderately High (Cardio Endurance)',
-            percentage: '70% - 80%',
-            minBpm: Math.round(maxHR * 0.70),
-            maxBpm: Math.round(maxHR * 0.80),
+            percentage: ranges[2].percentage,
+            minBpm: ranges[2].minBpm,
+            maxBpm: ranges[2].maxBpm,
             color: '#eab308',
             badgeColor: 'badge-warning',
             description: 'Moderate panting. You can speak short 3-4 word sentences at a time.',
@@ -122,9 +127,9 @@ export default function ZoneCalculatorForm() {
             zone: 4,
             feel: 'Hard',
             intensityName: 'High (Anaerobic / Threshold)',
-            percentage: '80% - 90%',
-            minBpm: Math.round(maxHR * 0.80),
-            maxBpm: Math.round(maxHR * 0.90),
+            percentage: ranges[3].percentage,
+            minBpm: ranges[3].minBpm,
+            maxBpm: ranges[3].maxBpm,
             color: '#f97316',
             badgeColor: 'badge-warning',
             description: 'Heavy breathing and high muscle burn. Speech is limited to single words.',
@@ -135,9 +140,9 @@ export default function ZoneCalculatorForm() {
             zone: 5,
             feel: 'Very Hard',
             intensityName: 'Very High / Peak (VO2 Max & Sprints)',
-            percentage: '90% - 100%',
-            minBpm: Math.round(maxHR * 0.90),
-            maxBpm: maxHR,
+            percentage: ranges[4].percentage,
+            minBpm: ranges[4].minBpm,
+            maxBpm: ranges[4].maxBpm,
             color: '#ef4444',
             badgeColor: 'badge-error',
             description: 'Maximal exertion sprint. Gasping for air, legs feel on fire.',
@@ -191,7 +196,7 @@ export default function ZoneCalculatorForm() {
             <div className="card bg-base-100 border border-base-300 shadow-xl overflow-hidden">
                 {/* Form Body */}
                 <form onSubmit={handleCalculate} className="card-body p-6 space-y-6">
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                         {/* Age Input */}
                         <fieldset className="fieldset w-full">
                             <label className="label font-bold text-base-content flex items-center gap-2" htmlFor="age">
@@ -215,10 +220,32 @@ export default function ZoneCalculatorForm() {
                             </p>
                         </fieldset>
 
-                        {/* Heart Rate Input */}
+                        {/* Resting Heart Rate Input (enables Karvonen) */}
+                        <fieldset className="fieldset w-full">
+                            <label className="label font-bold text-base-content flex items-center gap-2" htmlFor="restingHR">
+                                <span>Resting HR (optional)</span>
+                            </label>
+                            <input
+                                type="number"
+                                id="restingHR"
+                                name="restingHR"
+                                className="input outline-primary focus:border-primary w-full validator text-base"
+                                value={value.restingHR}
+                                onChange={handleChange}
+                                placeholder="E.G. 60"
+                                min={30}
+                                max={120}
+                                inputMode="numeric"
+                            />
+                            <p className="validator-hint">
+                                Enter 30 to 120 BPM
+                            </p>
+                        </fieldset>
+
+                        {/* Current Heart Rate Input */}
                         <fieldset className="fieldset w-full">
                             <label className="label font-bold text-base-content flex items-center gap-2" htmlFor="heartRate">
-                                <span>Heart Rate (BPM) <span className="text-error">*</span></span>
+                                <span>Current HR (optional)</span>
                             </label>
                             <input
                                 type="text"
@@ -227,8 +254,7 @@ export default function ZoneCalculatorForm() {
                                 className="input outline-primary focus:border-primary w-full validator text-base"
                                 value={value.heartRate}
                                 onChange={handleChange}
-                                placeholder="Enter your Heart Rate E.G. 88"
-                                required
+                                placeholder="E.G. 88"
                                 pattern="[0-9]+"
                                 inputMode="numeric"
                                 title="Only numbers are allowed"
@@ -385,7 +411,7 @@ export default function ZoneCalculatorForm() {
                                 <MdFitnessCenter className="text-primary text-xl" />
                                 Heart Rate Training Zones Table
                             </h3>
-                            <span className="text-xs text-base-content/70">Calculated for Age: <b>{numericAge} yrs</b> | Max HR: <b>{maxHR} BPM</b></span>
+                            <span className="text-xs text-base-content/70">Calculated for Age: <b>{numericAge} yrs</b> | Max HR: <b>{maxHR} BPM</b> (Tanaka) | Method: <b>{useKarvonen ? 'Karvonen' : '% of Max HR'}</b></span>
                         </div>
 
                         {/* Clean Dark Header Table exactly as in user image */}
