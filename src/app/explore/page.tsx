@@ -1,6 +1,7 @@
 import Link from "next/link";
 import React from "react";
 import type { Metadata } from "next";
+import { getAllCalculators } from "@/lib/categoryData";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/explore" },
@@ -16,9 +17,9 @@ export default function ExplorePage() {
             <h1 className="text-5xl font-bold">Explore Our Tools</h1>
             <p className="py-6">
               Discover a wide range of calculators designed to help you track, improve,
-              and optimize your fitness journey. From cardio to strength, we've got you covered.
+              and optimize your fitness journey. Start with our cardio and endurance calculators.
             </p>
-            <Link href="/calculators" className="btn btn-primary">
+            <Link href="/categories/cardio-and-endurance" className="btn btn-primary">
               Get Started
             </Link>
           </div>
@@ -27,34 +28,18 @@ export default function ExplorePage() {
 
       {/* Content Section */}
       <div className="container mx-auto px-4 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <div className="card bg-base-100 shadow-xl">
-            <div className="card-body">
-              <h2 className="card-title">Cardio & Endurance</h2>
-              <p>Precision tools to measure your cardiovascular fitness and pacing.</p>
-              <div className="card-actions justify-end mt-4">
-                <Link href="/categories/cardio-endurance" className="btn btn-sm btn-outline">Explore</Link>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {getAllCalculators().map((calc) => (
+            <div key={calc.id} className="card bg-base-100 shadow-xl">
+              <div className="card-body">
+                <h2 className="card-title">{calc.title}</h2>
+                <p>{calc.description}</p>
+                <div className="card-actions justify-end mt-4">
+                  <Link href={`/calculators/${calc.slug}`} className="btn btn-sm btn-outline">Calculate</Link>
+                </div>
               </div>
             </div>
-          </div>
-          <div className="card bg-base-100 shadow-xl">
-            <div className="card-body">
-              <h2 className="card-title">Strength & Muscle</h2>
-              <p>Calculators for your max lifts, reps, and overall strength potential.</p>
-              <div className="card-actions justify-end mt-4">
-                <Link href="/categories/strength" className="btn btn-sm btn-outline">Explore</Link>
-              </div>
-            </div>
-          </div>
-          <div className="card bg-base-100 shadow-xl">
-            <div className="card-body">
-              <h2 className="card-title">Health & Wellness</h2>
-              <p>Monitor your BMI, BMR, macros, and track your daily wellness metrics.</p>
-              <div className="card-actions justify-end mt-4">
-                <Link href="/categories/health" className="btn btn-sm btn-outline">Explore</Link>
-              </div>
-            </div>
-          </div>
+          ))}
         </div>
       </div>
     </div>

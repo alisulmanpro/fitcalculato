@@ -53,11 +53,10 @@ This guide is the hub for everything VO2 max on our site. From here, you can che
 
 ## **Related Guides**
 
-* [What is VO2 max](guide/what-is-vo2-max)  
-* [VO2 max chart](guide/vo2-max-chart)  
-* [VO2 max by age](guide/vo2-max-by-age)  
-* [How to measure VO2 max](guide/how-to-measure-vo2-max)  
-* [Understanding your score](guide/understanding-your-vo2-max-score)  
-* [How to improve VO2 max](guide/how-to-improve-vo2-max)  
-* [VO2 max for beginners](/)
+* [What is VO2 max](/calculators/vo2-max-calculator/guide/what-is-vo2-max)  
+* [VO2 max chart](/calculators/vo2-max-calculator/guide/vo2-max-chart)  
+* [VO2 max by age](/calculators/vo2-max-calculator/guide/vo2-max-by-age)  
+* [How to measure VO2 max](/calculators/vo2-max-calculator/guide/how-to-measure-vo2-max)  
+* [Understanding your score](/calculators/vo2-max-calculator/guide/understanding-your-vo2-max-score)  
+* [How to improve VO2 max](/calculators/vo2-max-calculator/guide/how-to-improve-vo2-max)  
 

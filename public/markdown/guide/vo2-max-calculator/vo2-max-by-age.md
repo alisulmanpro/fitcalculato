@@ -63,14 +63,14 @@ Across every decade covered here, one pattern holds steady: the difference betwe
 
 ## **Related Calculators**
 
-* [/calculators/vo2-max](http:///calculators/vo2-max)  
-* [/calculators/zone-2-heart-rate](http:///calculators/zone-2-heart-rate)
+* [VO2 Max Calculator](/calculators/vo2-max-calculator)  
+* [Zone 2 Heart Rate Calculator](/calculators/zone-2-heart-rate-calculator)
 
 ## **Related Guides**
 
-* [/guides/vo2-max](http:///guides/vo2-max)  
-* [/guides/vo2-max/what-is-vo2-max](http:///guides/vo2-max/what-is-vo2-max)  
-* [/guides/vo2-max/vo2-max-chart](http:///guides/vo2-max/vo2-max-chart)  
-* [/guides/vo2-max/how-to-measure-vo2-max](http:///guides/vo2-max/how-to-measure-vo2-max)  
-* [/guides/vo2-max/how-to-improve-vo2-max](http:///guides/vo2-max/how-to-improve-vo2-max)
+* [VO2 Max Guide](/calculators/vo2-max-calculator/guide)  
+* [What Is VO2 Max?](/calculators/vo2-max-calculator/guide/what-is-vo2-max)  
+* [VO2 Max Chart](/calculators/vo2-max-calculator/guide/vo2-max-chart)  
+* [How to Measure VO2 Max](/calculators/vo2-max-calculator/guide/how-to-measure-vo2-max)  
+* [How to Improve VO2 Max](/calculators/vo2-max-calculator/guide/how-to-improve-vo2-max)
 

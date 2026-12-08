@@ -18,7 +18,7 @@ This is the zone this entire site is built around, so it earns the longest expla
 
 A Zone 2 run should feel conversational. Your Zone 2 running pace will likely feel slower than you expect, sometimes uncomfortably so for experienced runners used to pushing harder. That's normal. Running in Zone 2 is about heart rate discipline, not ego.
 
-Full breakdown available in our [Zone 2 Heart Rate Guide](http:///guides/zone-2-heart-rate-guide) and [/calculators/zone-2-heart-rate-calculator](http:///calculators/zone-2-heart-rate-calculator).
+Full breakdown available in our [Zone 2 Heart Rate Guide](/calculators/zone-2-heart-rate-calculator/guide) and [Zone 2 Heart Rate Calculator](/calculators/zone-2-heart-rate-calculator).
 
 ## **Zone 3: The Grey Zone (70–80% of Max HR)**
 
@@ -55,7 +55,7 @@ This is exactly why heart rate, not pace or speed, is the more reliable guide ac
 
 ## **How to Figure Out Your Own Zone Boundaries**
 
-The most common method estimates maximum heart rate using the Tanaka formula, 208 − (0.7 × age), then applies each zone's percentage range to that number. For enhanced accuracy, the Karvonen method also incorporates your resting heart rate. Our [/calculators/zone-2-heart-rate-calculator](http:///calculators/zone-2-heart-rate-calculator) runs both automatically.
+The most common method estimates maximum heart rate using the Tanaka formula, 208 − (0.7 × age), then applies each zone's percentage range to that number. For enhanced accuracy, the Karvonen method also incorporates your resting heart rate. Our [Zone 2 Heart Rate Calculator](/calculators/zone-2-heart-rate-calculator) runs both automatically.
 
 Most fitness watches, including Garmins, auto-calculate zones but let you manually adjust settings if the default max heart rate estimate feels inaccurate.
 
@@ -80,17 +80,14 @@ Most fitness watches, including Garmins, auto-calculate zones but let you manual
 
 ## **Related Calculators**
 
-* [/calculators/zone-2-heart-rate-calculator](http:///calculators/zone-2-heart-rate-calculator)  
+* [Zone 2 Heart Rate Calculator](/calculators/zone-2-heart-rate-calculator)  
 * Maximum Heart Rate Calculator  
 * Heart Rate Reserve (Karvonen) Calculator
 
 ## **Related Guides**
 
-* [Zone 2 Heart Rate Guide](http:///guides/zone-2-heart-rate-guide) (cornerstone)  
-* [What Is Zone 2 Training](http:///guides/what-is-zone-2-training)  
-* [How to Calculate Zone 2 Heart Rate](http:///guides/how-to-calculate-zone-2-heart-rate)  
-* [Zone 2 Heart Rate by Age](http:///guides/zone-2-heart-rate-by-age)  
-* [Zone 2 Heart Rate Chart](http:///guides/zone-2-heart-rate-chart)  
-* [Zone 2 Training Benefits](http:///guides/zone-2-training-benefits)  
-* [Zone 2 Heart Rate for Beginners](http:///guides/zone-2-heart-rate-for-beginners)  
-* [Zone 2 Workout Guide](http:///guides/zone-2-workout-guide)
+* [Zone 2 Heart Rate Guide](/calculators/zone-2-heart-rate-calculator/guide) (cornerstone)  
+* [What Is Zone 2 Training](/blogs/what-Is-zone-2-training)  
+* [How to Calculate Zone 2 Heart Rate](/blogs/how-to-calculate-zone-2-heart-rate)  
+* [Zone 2 Heart Rate by Age](/blogs/zone-2-heart-rate-by-age)  
+* [Zone 2 Heart Rate Chart](/blogs/zone-2-heart-rate-chart)  

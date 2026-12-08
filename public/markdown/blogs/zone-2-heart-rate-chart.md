@@ -25,7 +25,7 @@ As your max heart rate naturally declines over time, your Zone 2 range shifts wi
 | 60 | 100–116 bpm |
 | 70 | 95–111 bpm |
 
-For the full breakdown by every age from 20 to 80, see our complete [Zone 2 Heart Rate by Age](http:///guides/zone-2-heart-rate-by-age) guide.
+For the full breakdown by every age from 20 to 80, see our complete [Zone 2 Heart Rate by Age](/blogs/zone-2-heart-rate-by-age) guide.
 
 ## **Zone 2 Heart Rate Chart by Resting Heart Rate (Karvonen Method)**
 
@@ -71,16 +71,16 @@ A chart on a screen does not train you. Here is how to put it to work.
 
 ## **Related Calculators**
 
-* [/calculators/zone-2-heart-rate-calculator](http:///calculators/zone-2-heart-rate-calculator)  
+* [Zone 2 Heart Rate Calculator](/calculators/zone-2-heart-rate-calculator)  
 * Maximum Heart Rate Calculator  
 * Heart Rate Reserve (Karvonen) Calculator
 
 ## **Related Guides**
 
-* [Zone 2 Heart Rate Guide](http:///guides/zone-2-heart-rate-guide) (cornerstone)  
-* [What Is Zone 2 Training](http:///guides/what-is-zone-2-training)  
-* [How to Calculate Zone 2 Heart Rate](http:///guides/how-to-calculate-zone-2-heart-rate)  
-* [Zone 2 Heart Rate by Age](http:///guides/zone-2-heart-rate-by-age)  
+* [Zone 2 Heart Rate Guide](/calculators/zone-2-heart-rate-calculator/guide) (cornerstone)  
+* [What Is Zone 2 Training](/blogs/what-Is-zone-2-training)  
+* [How to Calculate Zone 2 Heart Rate](/blogs/how-to-calculate-zone-2-heart-rate)  
+* [Zone 2 Heart Rate by Age](/blogs/zone-2-heart-rate-by-age)  
 * Zone 2 Training Benefits  
 * Zone 2 Heart Rate for Beginners  
 * Zone 2 Workout Guide  
