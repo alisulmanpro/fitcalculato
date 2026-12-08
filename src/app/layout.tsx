@@ -46,11 +46,6 @@ const jsonLd = {
     "priceCurrency": "USD",
   },
   "description": "Free, science-backed fitness and health calculators including Zone 2 heart rate, VO2 Max, BMI, and more.",
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.8",
-    "ratingCount": "150",
-  },
 };
 
 export default function RootLayout({

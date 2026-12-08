@@ -13,7 +13,7 @@ export default function Footer() {
         <aside>
           <Image src="/logo.svg" alt="FitCalculato" width={250} height={250} />
           <p className="w-full max-w-md">
-            Precision tools for metabolic, nutritional, and fitness health. Clinically validated calculators for performance athletes.
+            Free fitness and endurance calculators based on published research.
           </p>
           <div className="flex gap-5 items-center my-2">
             <CiShare2 className="text-xl text-slate-500" />

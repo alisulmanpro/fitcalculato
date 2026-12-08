@@ -142,10 +142,9 @@ export default function FAQsPage() {
 
       {/* ─── Stats Strip ─── */}
       <section className="w-full bg-base-200 border-y border-base-300 py-10 px-4">
-        <div className="max-w-4xl mx-auto grid grid-cols-3 gap-4 text-center">
+        <div className="max-w-4xl mx-auto grid grid-cols-2 gap-4 text-center">
           {[
             { value: "14", label: "Questions Answered" },
-            { value: "500+", label: "Peer-Reviewed Citations" },
             { value: "0", label: "Data Points Stored" },
           ].map((stat) => (
             <div key={stat.label}>

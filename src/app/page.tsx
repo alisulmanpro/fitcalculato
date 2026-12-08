@@ -4,7 +4,6 @@ import Image from "next/image";
 import PreFooter from "@/components/layout/PreFooter";
 import { getAllCategories } from "@/lib/categoryData";
 import { AppIcons } from "@/lib/icons";
-import TestimonialsCarousel from "@/components/ui/TestimonialsCarousel";
 
 
 export default function Home() {
@@ -133,15 +132,6 @@ export default function Home() {
           ))}
         </div>
       </section>
-
-      {/* ==== Testimonials ================================================ */}
-      <section className="w-full focus-within:shadow-md transition-shadow group bg-[#f2f4f6] py-24">
-        <div className="max-w-12xl mx-auto px-4 lg:px-10">
-          <h2 className="text-3xl text-[#1C2333] text-center mb-12">
-            Trusted by High Performers</h2>
-          <TestimonialsCarousel />
-        </div >
-      </section >
 
 
       {/* ==== Pre-Footer CTA ================================================ */}
