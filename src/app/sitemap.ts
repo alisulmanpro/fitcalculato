@@ -53,20 +53,49 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: 'monthly' as const,
       priority: 0.3,
     },
+    {
+      url: `${baseUrl}/author`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly' as const,
+      priority: 0.5,
+    },
   ];
 
-  // 2. Dynamic pages (Calculators list)
-  const calculators = [
-    { slug: 'zone-2-heart-rate-calculator' },
-    { slug: 'vo2-max-calculator' },
-  ];
+  const categoriesStore = await import('@/lib/categoryData').then(m => m.getAllCategories());
+  const allCalculators = categoriesStore.flatMap((cat: any) => cat.calculators);
 
-  const dynamicRoutes = calculators.map((item) => ({
-    url: `${baseUrl}/calculators/${item.slug}`, // Ensure URL structure 
+  const calculatorRoutes = allCalculators.map((item: any) => ({
+    url: `${baseUrl}/calculators/${item.slug}`,
     lastModified: new Date(),
     changeFrequency: 'monthly' as const,
     priority: 0.9,
   }));
 
-  return [...staticRoutes, ...dynamicRoutes];
+  const calculatorGuideRoutes = allCalculators
+    .filter((item: any) => item.slug === "zone-2-heart-rate-calculator")
+    .map((item: any) => ({
+      url: `${baseUrl}/calculators/${item.slug}/guide`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly' as const,
+      priority: 0.8,
+    }));
+
+  const articlesStore = await import('@/lib/categoryData').then(m => m.getAllBlogs());
+  const allArticles = articlesStore.flatMap((cat: any) => cat);
+
+  const articleRoutes = allArticles.map((item: BlogPost) => ({
+    url: `${baseUrl}/blogs/${item.id}`,
+    lastModified: new Date(),
+    changeFrequency: 'monthly' as const,
+    priority: 0.7,
+  }))
+
+  const categoryRoutes = categoriesStore.map((item: any) => ({
+    url: `${baseUrl}/categories/${item.slug}`,
+    lastModified: new Date(),
+    changeFrequency: 'monthly' as const,
+    priority: 0.7,
+  }));
+
+  return [...staticRoutes, ...calculatorRoutes, ...categoryRoutes, ...articleRoutes, ...calculatorGuideRoutes];
 }
