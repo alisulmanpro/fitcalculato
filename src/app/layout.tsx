@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Free Fitness & Health Calculators",
     description:
-      "Explore 20+ science-backed fitness calculators — Zone 2 heart rate, VO2 Max, BMI, and more.",
+      "Free Zone 2 heart rate and VO2 max calculators based on published research, with step-by-step guides.",
     url: "https://fitcalculato.com",
     siteName: "Fitness Calculator",
     type: "website",
@@ -41,7 +41,7 @@ const jsonLd = {
     "price": "0",
     "priceCurrency": "USD",
   },
-  "description": "Free, science-backed fitness and health calculators including Zone 2 heart rate, VO2 Max, BMI, and more.",
+  "description": "Free Zone 2 heart rate and VO2 max calculators based on published research.",
 };
 
 export default function RootLayout({
