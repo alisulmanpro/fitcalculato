@@ -5,7 +5,7 @@ export const metadata: Metadata = {
     "FitCalculato's privacy policy. Learn how we handle your data — we don't collect personal health data or require accounts.",
 
   alternates: {
-    canonical: "/faqs",
+    canonical: "/privacy",
   },
   openGraph: {
     title: "Privacy Policy",

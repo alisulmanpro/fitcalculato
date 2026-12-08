@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         openGraph: {
             title: blog.title,
             description: blog.excerpt,
-            url: "https://fitcalculato.com",
+            url: `https://fitcalculato.com${blog.SEO_canonical}`,
             siteName: 'Fitness Calculator',
             type: 'article',
         },

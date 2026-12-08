@@ -41,10 +41,13 @@ export async function generateMetadata({
   return {
     title: tool.title,
     description: tool.description,
+    alternates: {
+      canonical: tool.canonical,
+    },
     openGraph: {
       title: tool.title,
       description: tool.description,
-      url: `https://fitcalculato.com/${slug}`,
+      url: `https://fitcalculato.com${tool.canonical}`,
       siteName: "FitCalculato",
       type: "website",
     },

@@ -13,10 +13,6 @@ const montserrat = Montserrat({
 export const metadata: Metadata = {
   metadataBase: new URL("https://fitcalculato.com"),
 
-  alternates: {
-    canonical: "/",
-  },
-
   title: "Free Cardio & Endurance Calculators | Zone 2 & VO2 Max Tools",
 
   description:
