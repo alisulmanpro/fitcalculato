@@ -51,7 +51,7 @@ export default function DisclaimerPage() {
         <p>Our tools give you data. Useful, research-backed data. But data is a starting point for an informed conversation with your healthcare provider, not a replacement for one.</p>
 
         <h2>2. Always Consult a Qualified Healthcare Professional</h2>
-        <p>Before acting on results from any calculator on this site, whether that&apos;s a Zone 2 heart rate target, a <Link href="/vo2-max-calculator">vo2-max-calculator</Link>, or any other metric, please consult with a qualified healthcare professional who can evaluate your individual health history, current condition, and fitness goals.</p>
+        <p>Before acting on results from any calculator on this site, whether that&apos;s a Zone 2 heart rate target, a <Link href="/calculators/vo2-max-calculator">VO2 Max result</Link>, or any other metric, please consult with a qualified healthcare professional who can evaluate your individual health history, current condition, and fitness goals.</p>
         <p>This is especially important if you:</p>
         <ul>
           <li>Have a known heart condition, cardiovascular disease, or arrhythmia.</li>
@@ -70,8 +70,8 @@ export default function DisclaimerPage() {
         <p>Here is what that means in practice:</p>
         <p><strong>Individual variation is real.</strong> A formula built from population averages will produce a result that is accurate for the average person in that study. You may not be the average. Genetics, fitness history, health status, altitude, heat acclimatization, and dozens of other factors all influence your actual physiological responses. The number our tool produces is a strong, evidence-based starting point, not a precise measurement of your specific body.</p>
         <p><strong>Study populations have limits.</strong> Many landmark formulas in exercise science were developed using relatively narrow populations, predominantly healthy adults within specific age ranges, often from Western countries. If your profile differs significantly from those study samples, your results may be less accurate.</p>
-        <p><strong>Online calculators are not diagnostic instruments.</strong> If you need a precise VO2 Max reading, that requires a graded exercise test in a clinical or laboratory setting with metabolic gas analysis, the gold standard. Our <Link href="/vo2-max-calculator">vo2-max-calculator</Link> uses validated estimation methods, but &quot;validated estimation&quot; and &quot;laboratory measurement&quot; are not the same thing.</p>
-        <p><strong>Medications can override formula assumptions.</strong> Many common medications, particularly beta-blockers and calcium-channel blockers, significantly alter heart rate response during exercise. If you take any of these medications, heart rate-based calculators like our <Link href="/zone-two-heart-rate-calculator">Zone 2 Heart Rate Calculator</Link> will likely underestimate or misrepresent your training zones. Speak to your cardiologist or prescribing physician for guidance tailored to your medication profile.</p>
+        <p><strong>Online calculators are not diagnostic instruments.</strong> If you need a precise VO2 Max reading, that requires a graded exercise test in a clinical or laboratory setting with metabolic gas analysis, the gold standard. Our <Link href="/calculators/vo2-max-calculator">VO2 Max result</Link> uses validated estimation methods, but &quot;validated estimation&quot; and &quot;laboratory measurement&quot; are not the same thing.</p>
+        <p><strong>Medications can override formula assumptions.</strong> Many common medications, particularly beta-blockers and calcium-channel blockers, significantly alter heart rate response during exercise. If you take any of these medications, heart rate-based calculators like our <Link href="/calculators/zone-2-heart-rate-calculator">Zone 2 Heart Rate Calculator</Link> will likely underestimate or misrepresent your training zones. Speak to your cardiologist or prescribing physician for guidance tailored to your medication profile.</p>
 
         <h2>4. The Research We Build On</h2>
         <p>FitCalculato&apos;s tools are based on peer-reviewed, published research. We don&apos;t use arbitrary formulas, every methodology we implement has a traceable source. The core research underpinning our current calculators includes:</p>
@@ -131,7 +131,7 @@ export default function DisclaimerPage() {
         <p>If you have questions about this disclaimer, want to flag a concern about one of our tools, or believe a formula on our site needs to be reviewed against newer research, we want to hear from you.</p>
         <p><Link href="/contact">/contact</Link></p>
         <p>We read every message and take methodology feedback seriously.</p>
-        <p><em>FitCalculato: Science-backed precision for your fitness journey.</em> <Link href="/">Home</Link> | <Link href="/calculators">Calculators</Link> | <Link href="/about">About</Link> | <Link href="/contact">/contact</Link></p>
+        <p><em>FitCalculato: Science-backed precision for your fitness journey.</em> <Link href="/">Home</Link> | <Link href="/explore">Calculators</Link> | <Link href="/about">About</Link> | <Link href="/contact">/contact</Link></p>
       </div>
     </main>
   );

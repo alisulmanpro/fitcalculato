@@ -25,7 +25,7 @@ This chart uses the **Tanaka formula**, 208 − (0.7 × age), which is the most 
 | 75 | 156 bpm | 94–109 bpm |
 | 80 | 152 bpm | 91–106 bpm |
 
-Want your exact number instead of the nearest row? Our [/calculators/zone-2-heart-rate-calculator](http:///calculators/zone-2-heart-rate-calculator) does the math instantly, down to your exact age.
+Want your exact number instead of the nearest row? Our [Zone 2 Heart Rate Calculator](/calculators/zone-2-heart-rate-calculator) does the math instantly, down to your exact age.
 
 ## **A Small, Honest Quirk in the Formulas**
 
@@ -52,7 +52,7 @@ Age sets the baseline, but a few other things move your actual Zone 2 heart rate
 
 ## **FAQs**
 
-**What is my Zone 2 heart rate for my age?** Find your age in the chart above for a fast estimate, or use the [/calculators/zone-2-heart-rate-calculator](http:///calculators/zone-2-heart-rate-calculator) for your exact number based on your specific birth year and, optionally, your resting heart rate.
+**What is my Zone 2 heart rate for my age?** Find your age in the chart above for a fast estimate, or use the [Zone 2 Heart Rate Calculator](/calculators/zone-2-heart-rate-calculator) for your exact number based on your specific birth year and, optionally, your resting heart rate.
 
 **Does Zone 2 heart rate get lower as you get older?**
 
@@ -72,14 +72,14 @@ Yes\! On average, maximum heart rate decreases by approximately 0.7 beats per mi
 
 ## **Related Calculators**
 
-* [/calculators/zone-2-heart-rate-calculator](http:///calculators/zone-2-heart-rate-calculator)  
+* [Zone 2 Heart Rate Calculator](/calculators/zone-2-heart-rate-calculator)  
 * Maximum Heart Rate Calculator
 
 ## **Related Guides**
 
-* [Zone 2 Heart Rate Guide](http:///guides/zone-2-heart-rate-guide) (cornerstone)  
-* [What Is Zone 2 Training](http:///guides/what-is-zone-2-training)  
-* [How to Calculate Zone 2 Heart Rate](http:///guides/how-to-calculate-zone-2-heart-rate)  
+* [Zone 2 Heart Rate Guide](/calculators/zone-2-heart-rate-calculator/guide) (cornerstone)  
+* [What Is Zone 2 Training](/blogs/what-Is-zone-2-training)  
+* [How to Calculate Zone 2 Heart Rate](/blogs/how-to-calculate-zone-2-heart-rate)  
 * Zone 2 Heart Rate Chart  
 * Zone 2 Training Benefits  
 * Zone 2 Heart Rate for Beginners  
