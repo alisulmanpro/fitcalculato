@@ -48,7 +48,7 @@ const DynamicCalculatorHub = ({ calculators }: { calculators: Calculator[] }) =>
                     <span className="w-2 h-14 bg-primary rounded-full block"></span>
                     <div className="space-y-2">
                         <h2 className="text-2xl text-base-content mb-px" > Precision Calculators</h2>
-                        <p className="text-sm text-slate-600">Clinical-grade tools to quantify your baseline metrics.</p>
+                        <p className="text-sm text-slate-600">Research-based tools to quantify your baseline metrics.</p>
                     </div>
                 </div>
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 py-5">

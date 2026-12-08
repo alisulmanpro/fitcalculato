@@ -35,17 +35,17 @@ export default function AboutPage() {
 
         <h2>Fitness Data Should Be Accurate. We Make Sure It Is.</h2>
         <p>There are thousands of fitness calculators online. Most are wrong, or at least outdated. FitCalculato exists because you deserve better than a formula copied in 2008 and never updated.</p>
-        <p>We build clinical-grade fitness and health calculation tools that are free, research-backed, and built for real people, whether you&apos;re a beginner figuring out your first training zone or an experienced athlete dialing in your aerobic base.</p>
+        <p>We build fitness and health calculation tools that are free, research-backed, and built for real people, whether you&apos;re a beginner figuring out your first training zone or an experienced athlete dialing in your aerobic base.</p>
 
         <h2>Our Story</h2>
         <p>Someone on our team was trying to find a reliable <Link href="/zone-two-heart-rate-calculator">Zone 2 heart rate calculator</Link>, not a rough estimate, but a real number based on their actual physiology. What they found were pages cluttered with banner ads, five different calculators using five different formulas with no explanation of which one was correct, and zero sources to verify anything.</p>
         <p>That experience stuck. Because the problem wasn&apos;t just one calculator, it was the entire category. Fitness tools had become filler content. Pages that existed to rank, collect a click, and move on. Nobody was asking the real question: is this number actually accurate for the person using it?</p>
         <p>So we decided to build something different.</p>
-        <p>FitCalculato launched with one goal: to make clinical-grade methodology genuinely accessible. Not locked behind a $ 40-a-month app. Not buried in a research journal. Just clean, free tools that explain what they&apos;re calculating, why they&apos;re using a particular formula, and where that formula comes from.</p>
+        <p>FitCalculato launched with one goal: to make research-based methodology genuinely accessible. Not locked behind a $ 40-a-month app. Not buried in a research journal. Just clean, free tools that explain what they&apos;re calculating, why they&apos;re using a particular formula, and where that formula comes from.</p>
         <p>We started with two tools, our <Link href="/zone-two-heart-rate-calculator">Zone 2 Heart Rate Calculator</Link> and our <Link href="/vo2-max-calculator">vo2-max-calculator</Link> , because those two metrics sit at the foundation of almost every endurance and longevity training protocol. From there, we&apos;ve been expanding the toolkit steadily, always with the same standard: if we can&apos;t source the methodology, we don&apos;t publish the tool.</p>
 
         <h2>What We Actually Do?</h2>
-        <p>FitCalculato is a directory of clinical-grade fitness and health calculators. Every tool we publish meets the same bar:</p>
+        <p>FitCalculato is a directory of research-based fitness and health calculators. Every tool we publish meets the same bar:</p>
         <p><strong>The formula has a source.</strong> We don&apos;t use arbitrary equations. Every calculation method we implement comes from peer-reviewed research, journals like Sports Medicine, the Journal of Applied Physiology, and guidelines published by the American College of Sports Medicine (ACSM) and the National Strength and Conditioning Association (NSCA).</p>
         <p><strong>We explain the methodology.</strong> Each tool tells you which formula it uses and why. If two validated methods exist for the same metric, we give you both and explain the difference.</p>
         <p><strong>We keep it simple.</strong> Clinical precision doesn&apos;t have to mean clinical complexity. You enter your numbers, you get your result, and you understand what it means. No jargon wall. No upsell.</p>

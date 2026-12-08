@@ -42,7 +42,7 @@ export default function TermsOfServicePage() {
         <p>If you have questions before you proceed, you are welcome to <Link href="/contact">contact</Link> first.</p>
         
         <h2>1. Who We Are</h2>
-        <p>FitCalculato is an independent fitness and health tool platform offering free, science-backed calculators and informational content. Our tools are built on peer-reviewed research and designed to give users clinical-grade fitness metrics without the cost or friction of premium apps or professional assessments.</p>
+        <p>FitCalculato is an independent fitness and health tool platform offering free, science-backed calculators and informational content. Our tools are built on peer-reviewed research and designed to give users research-based fitness estimates without the cost or friction of premium apps or professional assessments.</p>
         <p>You can learn more about our approach, our methodology, and the team behind this platform on our <Link href="/about">About page</Link>.</p>
         <p>We are not a medical provider, a gym, a supplement company, or a healthcare organization. We are a technology and content platform. That distinction matters, and it is explained in detail in our <Link href="/disclaimer">disclaimer</Link>, which forms part of these terms by reference.</p>
         
