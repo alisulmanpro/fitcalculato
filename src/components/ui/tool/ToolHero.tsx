@@ -8,7 +8,7 @@ export default function ToolHero() {
       <h1 className="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl text-on-background">Zone 2 Heart Rate Calculator: How to Calculate Your Fat-Burning Zone and Actually Use It </h1>
       <Image 
       src="/Gym.jpg" 
-      alt="Zone 2 Heart Rate Calculator Usage in Gym" 
+      alt="Rack of dumbbells in a gym with a person exercising in the background" 
       width={1200}
       height={600}/>
     <p className="font-body-lg text-body-lg text-on-surface-variant">

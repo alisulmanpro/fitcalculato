@@ -159,7 +159,7 @@ export default function EducationalContent() {
           study published in Translational Sports Medicine
         </Link> tested 50 experienced cyclists and found that standardized heart rate percentages showed "wide individual differences" in actual metabolic responses. The variability in Zone 2 markers ranged from 6% to 29% depending on the metric used.
         </p>
-        <Image src="/HeartRate.jpg" alt="Zone 2 Heart Rate" width={1200} height={600} />
+        <Image src="/HeartRate.jpg" alt="Gloved hands holding a pencil over an ECG heart rate printout, with a stethoscope and red heart model nearby" width={1200} height={600} />
         <p>Two people of the same age and fitness level can have Zone 2 ranges that differ by 10–15 beats per minute. That's not a rounding error; that's a whole different level of effort.
           So the formula gives you a Zone 2 heart rate calculation that's a great starting point, not a final answer.
         </p>
@@ -264,7 +264,7 @@ export default function EducationalContent() {
         </p>
         <Image
           src="/Cycling.jpg"
-          alt="Zone 2 Heart Rate Calculator for Cycling"
+          alt="Group of cyclists riding together on a road during a bike race"
           width={1200}
           height={600}
         />

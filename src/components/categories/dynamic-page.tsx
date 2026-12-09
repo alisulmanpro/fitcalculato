@@ -104,7 +104,7 @@ const StaticTopic = () => {
                             <div className="h-96">
                                 <Image
                                     src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1HK9FRXcVsP61t_fK0rmvu08fyvSOeTtQjjDZzW3NWmKWO4bLDvAFwqztAgJPF6VHERJTEg0PdqBjD2emjo5VrWV5e-TnWhqsDFt9BMLNuKq5ma_oQjYw2JKjUETJMkXvPsojFclXTMcVfVkmcAqof7n8WouEXOs1gI2NUQ7rtYrm6CVGb4ChXavInV1amup1wAcsFpPhlqF0gbJBTl7xa0-c0Ch84h_Qx9inFH0B1RlAxIRYdcDy"
-                                    alt="Banner Background"
+                                    alt=""
                                     fill
                                     className="object-cover brightness-95"
                                     priority
