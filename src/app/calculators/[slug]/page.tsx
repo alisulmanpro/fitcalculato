@@ -5,17 +5,21 @@ import Vo2MaxCalculator from '@/components/pages/vo2max';
 import {  getCalculatorBySlug } from '@/lib/categoryData';
 import JsonLd from '@/components/JsonLd';
 
+import { ZONE_2_KEYWORDS } from "@/lib/seoKeywords";
+
 const tools: Record<string, {
   component: React.ComponentType<{ slug: string }>;
   title: string;
   description: string;
+  keywords?: string[];
   canonical: string;
 }> = {
   "zone-2-heart-rate-calculator": {
     component: ZoneCalculator,
     title:  getCalculatorBySlug("zone-2-heart-rate-calculator")?.SEO_tilte as string,
     description: getCalculatorBySlug("zone-2-heart-rate-calculator")?.SEO_description as string,
-    canonical: getCalculatorBySlug("zone-2-heart-rate-calculator")?.SEO_canonical as string
+    canonical: getCalculatorBySlug("zone-2-heart-rate-calculator")?.SEO_canonical as string,
+    keywords: ZONE_2_KEYWORDS,
   },
   "vo2-max-calculator": {
     component: Vo2MaxCalculator,
@@ -42,6 +46,7 @@ export async function generateMetadata({
   return {
     title: tool.title,
     description: tool.description,
+    keywords: tool.keywords,
     alternates: {
       canonical: tool.canonical,
     },
