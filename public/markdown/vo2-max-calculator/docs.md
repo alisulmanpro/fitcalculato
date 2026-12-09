@@ -144,16 +144,12 @@ Elite endurance scores typically top 60 mL/kg/min in men and 52 mL/kg/min in wom
 
 ## **Related Calculators**
 
-* Zone 2 Heart Rate Calculator  
-* Target Heart Rate Calculator  
-* Body Fat Percentage Calculator
+* [Zone 2 Heart Rate Calculator](/calculators/zone-2-heart-rate-calculator)  
 
 ## **Related Guides**
 
-* What Is VO2 Max  
-* VO2 Max Chart  
-* VO2 Max by Age  
-* How to Measure VO2 Max  
-* How to Improve VO2 Max  
-* VO2 Max Training Guide
-
+* [What Is VO2 Max?](/calculators/vo2-max-calculator/guide/what-is-vo2-max)  
+* [VO2 Max Chart](/calculators/vo2-max-calculator/guide/vo2-max-chart)  
+* [VO2 Max by Age](/calculators/vo2-max-calculator/guide/vo2-max-by-age)  
+* [How to Measure VO2 Max](/calculators/vo2-max-calculator/guide/how-to-measure-vo2-max)  
+* [How to Improve VO2 Max](/calculators/vo2-max-calculator/guide/how-to-improve-vo2-max)  

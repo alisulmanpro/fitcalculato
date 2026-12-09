@@ -70,16 +70,11 @@ Start with two to three 30- to 45-minute sessions per week, increasing duration 
 ## **Related Calculators**
 
 * [Zone 2 Heart Rate Calculator](/calculators/zone-2-heart-rate-calculator)  
-* Maximum Heart Rate Calculator  
-* Heart Rate Reserve (Karvonen) Calculator
 
 ## **Related Guides**
 
-* [Zone 2 Heart Rate Guide](/calculators/zone-2-heart-rate-calculator/guide) (cornerstone)  
-* Zone 2 Heart Rate Chart  
-* How to Calculate Zone 2 Heart Rate  
-* Zone 2 Heart Rate by Age  
-* Zone 2 Training Benefits  
-* Zone 2 Heart Rate for Beginners  
-* Zone 2 Workout Guide  
-* Zone 2 Heart Rate Zones Explained
+* [Zone 2 Heart Rate Guide](/calculators/zone-2-heart-rate-calculator/guide)  
+* [Zone 2 Heart Rate Chart](/blogs/zone-2-heart-rate-chart)  
+* [How to Calculate Zone 2 Heart Rate](/blogs/how-to-calculate-zone-2-heart-rate)  
+* [Zone 2 Heart Rate by Age](/blogs/zone-2-heart-rate-by-age)  
+* [Zone 2 Heart Rate Zones Explained](/blogs/zone-2-heart-rate-zones-explained)  

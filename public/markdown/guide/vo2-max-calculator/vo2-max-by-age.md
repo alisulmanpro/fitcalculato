@@ -1,7 +1,7 @@
 
 Your VO2 max isn't a fixed number you're born with and stuck with forever. It shifts across your life, shaped by biology, training habits, and how much cardio work you're actually putting in. Knowing what's normal for your age helps you set realistic goals and tells you whether a shift in your numbers is just natural aging or a sign to pay closer attention.
 
-For your exact numeric range by decade and sex, the VO2 Max Chart on this site has the full breakdown. This guide covers the "why" behind those numbers: what's physically happening in your body at each age, and how to train around it.
+For your exact numeric range by decade and sex, the [VO2 Max Chart](/calculators/vo2-max-calculator/guide/vo2-max-chart) on this site has the full breakdown. This guide covers the "why" behind those numbers: what's physically happening in your body at each age, and how to train around it.
 
 ## **Why VO2 Max Changes With Age**
 

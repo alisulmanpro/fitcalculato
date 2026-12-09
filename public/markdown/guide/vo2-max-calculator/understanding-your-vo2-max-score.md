@@ -68,15 +68,15 @@ Once you know where you stand, the useful next step depends on your starting poi
 
 ## **Related Calculators**
 
-* VO2 Max Calculator  
-* Zone 2 Heart Rate Calculator
+* [VO2 Max Calculator](/calculators/vo2-max-calculator)  
+* [Zone 2 Heart Rate Calculator](/calculators/zone-2-heart-rate-calculator)  
 
 ## **Related Guides**
 
-* VO2 Max Guide (Cornerstone)  
-* What Is VO2 Max?  
-* VO2 Max Chart by Age and Sex  
-* VO2 Max by Age  
-* How to Measure VO2 Max  
-* How to Improve VO2 Max
+* [VO2 Max Guide](/calculators/vo2-max-calculator/guide)  
+* [What Is VO2 Max?](/calculators/vo2-max-calculator/guide/what-is-vo2-max)  
+* [VO2 Max Chart](/calculators/vo2-max-calculator/guide/vo2-max-chart)  
+* [VO2 Max by Age](/calculators/vo2-max-calculator/guide/vo2-max-by-age)  
+* [How to Measure VO2 Max](/calculators/vo2-max-calculator/guide/how-to-measure-vo2-max)  
+* [How to Improve VO2 Max](/calculators/vo2-max-calculator/guide/how-to-improve-vo2-max)  
 

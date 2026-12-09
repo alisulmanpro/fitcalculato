@@ -26,13 +26,13 @@ This is where context does all the work. A VO2 max score means nothing on its ow
 
 Average VO2 max scores decline gradually starting around age 30, at roughly 10% per decade for people who don't specifically train for cardio. That decline isn't fixed, though regular aerobic exercise slows it noticeably, and plenty of lifelong runners and cyclists in their fifties and sixties post numbers that would embarrass a sedentary twenty-something.
 
-For a full breakdown by decade and sex, the VO2 Max Chart and VO2 Max by Age guides in this hub go into the specific ranges. This guide is the overview; those are where the exact numbers live.
+For a full breakdown by decade and sex, the [VO2 Max Chart](/calculators/vo2-max-calculator/guide/vo2-max-chart) and [VO2 Max by Age](/calculators/vo2-max-calculator/guide/vo2-max-by-age) guides go into the specific ranges. This guide is the overview; those are where the exact numbers live.
 
 ## **How to Increase Your VO2 Max**
 
 The good news: VO2 max responds well to training, and untrained adults tend to see the fastest early gains. Two approaches consistently show up in the research as the most effective, often working best in combination rather than alone.
 
-Steady, moderate-intensity cardio, the kind where you can still hold a conversation, builds the aerobic base that everything else sits on top of. This is the territory covered in our Zone 2 Training guides, and it's unglamorous but genuinely foundational.
+Steady, moderate-intensity cardio, the kind where you can still hold a conversation, builds the aerobic base that everything else sits on top of. This is the territory covered in our [Zone 2 Heart Rate Guide](/calculators/zone-2-heart-rate-calculator/guide), and it's unglamorous but genuinely foundational.
 
 Doing high-intensity interval training once or twice a week pushes your ceiling further and yields faster, measurable improvements in your VO2 max. Short, hard efforts followed by recovery periods repeated over weeks are what most structured VO2 max training programs are built around.
 

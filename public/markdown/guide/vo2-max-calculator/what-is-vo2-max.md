@@ -36,7 +36,7 @@ Yes, but it depends heavily on your age and sex, so there's no single universal 
 
 Broadly speaking, VO2 max peaks in your twenties and declines gradually afterward unless you train specifically to counter it. Average scores sit noticeably lower than "good" scores at every age, simply because most adults aren't training their cardiovascular system on purpose. The highest VO2 max scores ever recorded belong to elite cross-country skiers and cyclists, some of whom have tested above 90 ml/kg/min, roughly double what a fit recreational adult typically posts.
 
-For the specific numbers that apply to your age and sex, the VO2 Max Chart and VO2 Max by Age guides on this site break down exact ranges by decade.
+For the specific numbers that apply to your age and sex, the [VO2 Max Chart](/calculators/vo2-max-calculator/guide/vo2-max-chart) and [VO2 Max by Age](/calculators/vo2-max-calculator/guide/vo2-max-by-age) guides on this site break down exact ranges by decade.
 
 ## **How Is VO2 Max Measured?**
 
@@ -60,7 +60,7 @@ Instead, most people estimate their VO2 max using heart-rate-based formulas, tim
 
 ## **Where to Go Next**
 
-With the basics covered, you can check where you rank on our VO2 Max Chart or grab a fast estimate using the VO2 Max Calculator. If you're more interested in raising the number than just measuring it, the How to Improve VO2 Max guide covers exactly what moves it.
+With the basics covered, you can check where you rank on our [VO2 Max Chart](/calculators/vo2-max-calculator/guide/vo2-max-chart) or grab a fast estimate using the [VO2 Max Calculator](/calculators/vo2-max-calculator). If you're more interested in raising the number than just measuring it, the [How to Improve VO2 Max](/calculators/vo2-max-calculator/guide/how-to-improve-vo2-max) guide covers exactly what moves it.
 
 ## **Related Calculators**
 
