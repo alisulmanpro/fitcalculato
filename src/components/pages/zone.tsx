@@ -43,7 +43,7 @@ export default function ZoneCalculator({ slug = 'zone-2-heart-rate-calculator' }
                             <div className="relative w-24 h-24 md:w-28 md:h-28 shrink-0 rounded-lg overflow-hidden">
                                 <Image
                                     src="/guidance.jpg"
-                                    alt="Zone 2 Heart Rate Guide"
+                                    alt="Person walking along a road at sunset"
                                     fill
                                     className="object-cover group-hover:scale-105 transition-transform duration-300"
                                 />

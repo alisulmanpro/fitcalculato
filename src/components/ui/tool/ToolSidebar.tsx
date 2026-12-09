@@ -25,7 +25,7 @@ export default function ToolSidebar() {
           <div className="relative w-20 h-20 shrink-0 rounded-lg overflow-hidden">
             <Image
               src="/guidance.jpg"
-              alt="Zone 2 Heart Rate Guide"
+              alt="Person walking along a road at sunset"
               fill
               className="object-cover group-hover:scale-105 transition-transform duration-300"
             />
