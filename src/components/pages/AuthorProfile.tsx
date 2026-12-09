@@ -3,16 +3,14 @@
 import Image from "next/image";
 import { useState } from "react";
 import Link from "next/link";
-import { FaLinkedin, FaGithub, FaXTwitter } from "react-icons/fa6";
+import { FaLinkedin } from "react-icons/fa6";
 import {
   TbActivityHeartbeat,
   TbBook,
   TbTools,
   TbFolderOff,
-  TbAward,
 } from "react-icons/tb";
 import { IoMdArrowForward, IoIosArrowRoundForward } from "react-icons/io";
-import { RiVerifiedBadgeFill } from "react-icons/ri";
 import { getAllCalculators, getAllBlogs } from "@/lib/categoryData";
 import { AppIcons } from "@/lib/icons";
 
@@ -45,9 +43,6 @@ export default function AuthorProfile() {
                   className="object-cover rounded-full"
                   priority
                 />
-                <div className="absolute -bottom-1 -right-1 bg-primary text-secondary p-1.5 rounded-full border-2 border-base-200 shadow-md">
-                  <TbAward className="size-5" />
-                </div>
               </div>
             </div>
 
@@ -58,9 +53,6 @@ export default function AuthorProfile() {
                   <h1 className="text-3xl md:text-4xl font-extrabold tracking-tight text-secondary">
                     Muhammad Noman Akram
                   </h1>
-                  <div className="tooltip tooltip-right" data-tip="Verified Developer">
-                    <RiVerifiedBadgeFill className="text-primary size-6.5" />
-                  </div>
                 </div>
                 <p className="text-sm font-semibold tracking-wide uppercase text-accent">
                   Health &amp; Fitness Data Specialist &amp; Lead Developer at FitCalculators
@@ -68,10 +60,7 @@ export default function AuthorProfile() {
               </div>
 
               <p className="text-neutral max-w-3xl leading-relaxed text-sm md:text-base">
-                Muhammad Noman Akram is a Medical and Fitness Writer & Researcher with 5+ years
-                of experience in cardiovascular training and health technology. He is a certified
-                endurance coach dedicated to simplifying complex fitness science into clear,
-                evidence-based tools for athletes, trainers, and health-conscious individuals.
+                Muhammad Noman Akram builds and maintains FitCalculato&apos;s calculators and writes its guides, working from published research. His LinkedIn profile has his full background.
               </p>
 
               <div className="flex items-center justify-center lg:justify-start gap-2">
@@ -83,24 +72,6 @@ export default function AuthorProfile() {
                   aria-label="LinkedIn Profile"
                 >
                   <FaLinkedin className="size-5" />
-                </a>
-                <a
-                  href="https://twitter.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn btn-circle btn-sm btn-ghost hover:bg-primary/20 hover:text-primary"
-                  aria-label="Twitter Profile"
-                >
-                  <FaXTwitter className="size-5" />
-                </a>
-                <a
-                  href="https://github.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn btn-circle btn-sm btn-ghost hover:bg-primary/20 hover:text-primary"
-                  aria-label="GitHub Profile"
-                >
-                  <FaGithub className="size-5" />
                 </a>
               </div>
             </div>

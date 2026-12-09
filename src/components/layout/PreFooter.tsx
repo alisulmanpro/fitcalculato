@@ -19,7 +19,7 @@ const PreFooter = () => {
                         className="text-2xl text-[#1C2333] mb-4 tracking-tight">
                         Have a Question or Need a Custom Tool?</h2>
                     <p className="text-slate-600 mb-8">
-                        Our team of clinical experts and data scientists is here to help you
+                        Our team is here to help you
                         navigate your fitness journey with absolute precision.
                     </p>
                     <button
