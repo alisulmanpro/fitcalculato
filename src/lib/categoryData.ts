@@ -15,14 +15,14 @@ const categoriesStore: Record<string, CategoryData> = {
                 category: 'cardio-and-endurance',
                 icon: 'TbActivityHeartbeat',
                 top: true,
-                SEO_tilte: "Zone 2 Heart Rate Calculator: Unlock Your Ideal Training Zone",
+                SEO_tilte: "Zone 2 Heart Rate Calculator by Age (Tanaka & Karvonen)",
                 SEO_description: "Calculate your Zone 2 heart rate by age using the Tanaka and Karvonen formulas. See your exact range, learn how to interpret it, and train smarter.",
                 SEO_canonical: "/calculators/zone-2-heart-rate-calculator",
                 guide: [
                     {
                         id: 'zone-2-heart-rate-guide',
-                        title: 'Zone 2 Heart Rate Guide',
-                        description: 'Learn the science behind training smart with Zone 2 heart rate guide.',
+                        title: 'Zone 2 Heart Rate Guide: Training Zones Explained',
+                        description: 'Learn how Zone 2 training works, why it builds endurance, and how to use your heart rate zones to train smarter.',
                         type: 'main',
                     }
                 ]
@@ -35,14 +35,14 @@ const categoriesStore: Record<string, CategoryData> = {
                 category: 'cardio-and-endurance',
                 icon: 'TbLungs',
                 top: true,
-                SEO_tilte: "VO2 Max Calculator",
-                SEO_description: "Calculate your VO2 max and discover your true biological fitness age.",
+                SEO_tilte: "VO2 Max Calculator: Estimate Your Fitness Score and Age",
+                SEO_description: "Free VO2 max calculator. Enter your VO2 max or estimate it from your resting heart rate, then see your fitness age and how you rank for your age and sex.",
                 SEO_canonical: "/calculators/vo2-max-calculator",
                 guide: [
                     {
                         id: 'vo2-max-guide',
-                        title: 'VO2 Max Guide: What It Is, Why It Matters, and How to Improve It',
-                        description: 'Ask doctors which single number best forecasts overall lifespan, and more now point to one metric: VO2 max. Not cholesterol. Not resting heart rate. Not even blood pressure. It reflects your peak aerobic capacity.',
+                        title: 'VO2 Max Guide: What It Is and How to Improve It',
+                        description: 'VO2 max reflects your peak aerobic capacity and is one of the strongest predictors of lifespan. Learn what it is, how to measure it, and how to improve it.',
                         type: 'main',
                     },
                     {
@@ -54,7 +54,7 @@ const categoriesStore: Record<string, CategoryData> = {
                     {
                         id: 'vo2-max-chart',
                         title: 'VO2 Max Chart: Average Scores by Age and Sex',
-                        description: ' VO2 max chart by age and sex, covering men and women from their 20s to 70s. See exactly where your score falls, from poor to superior.',
+                        description: 'VO2 max chart by age and sex, covering men and women from their 20s to 70s. See exactly where your score falls, from poor to superior.',
                         type: 'related',
                     },
                     {
@@ -66,19 +66,19 @@ const categoriesStore: Record<string, CategoryData> = {
                     {
                         id: 'how-to-measure-vo2-max',
                         title: 'How to Measure VO2 Max: Every Method Compared',
-                        description: ' How to measure VO2 max, from lab tests to home methods. Compare the Cooper test, Rockport walk, heart rate formulas, and wearable estimates.',
+                        description: 'How to measure VO2 max, from lab tests to home methods. Compare the Cooper test, Rockport walk, heart rate formulas, and wearable estimates.',
                         type: 'related',
                     },
                     {
                         id: 'understanding-your-vo2-max-score',
-                        title: 'Understanding Your VO2 Max Score: What the Number Actually Means',
+                        title: 'Understanding Your VO2 Max Score: What It Means',
                         description: 'Understanding your VO2 max score means more than checking a chart. Learn what your number really means for daily life, long-term health, and training.',
                         type: 'related',
                     },
                     {
                         id: 'how-to-improve-vo2-max',
                         title: 'How to Improve VO2 Max: A Science-Based Training Plan',
-                        description: 'How to improve VO2 max with proven training methods, realistic timelines, and the mistakes that quietly stall progress. A science-based plan for every fitness level. ',
+                        description: 'How to improve VO2 max with proven training methods, realistic timelines, and the mistakes that quietly stall progress. A science-based plan for every fitness level.',
                         type: 'related',
                     },
                 ]
@@ -94,7 +94,7 @@ const categoriesStore: Record<string, CategoryData> = {
                 link: '/public/markdown/blogs/how-to-calculate-zone-2-heart-rate.md',
                 SEO_canonical: "/blogs/how-to-calculate-zone-2-heart-rate",
                 SEO_description: "Learn how to calculate Zone 2 heart rate using the Tanaka, Fox, Karvonen, and Maffetone formulas, with worked examples and the mistakes that throw the number off.",
-                SEO_title: "How to Calculate Zone 2 Heart Rate: 4 Simple Ways to Get It Righ",
+                SEO_title: "How to Calculate Zone 2 Heart Rate: 4 Methods Explained",
             },
             {
                 id: 'what-Is-zone-2-training',
@@ -114,7 +114,7 @@ const categoriesStore: Record<string, CategoryData> = {
                 link: '/public/markdown/blogs/zone-2-heart-rate-by-age.md',
                 SEO_canonical: "/blogs/zone-2-heart-rate-by-age",
                 SEO_description: "See your Zone 2 heart rate range by age from 20 to 80, why the number shifts as you get older, and what actually stays the same no matter your age.",
-                SEO_title: "Zone 2 Heart Rate by Age: Full Chart and What Actually Changes",
+                SEO_title: "Zone 2 Heart Rate by Age: Chart and What Changes",
             },
             {
                 id: 'zone-2-heart-rate-chart',
@@ -124,7 +124,7 @@ const categoriesStore: Record<string, CategoryData> = {
                 link: '/public/markdown/blogs/zone-2-heart-rate-chart.md',
                 SEO_canonical: "/blogs/zone-2-heart-rate-chart",
                 SEO_description: "A complete Zone 2 heart rate chart showing all five training zones, percentage ranges, and how to read your numbers whether you train by age or heart rate reserve.",
-                SEO_title: "Zone 2 Heart Rate Chart: All 5 Zones, Explained in One Place",
+                SEO_title: "Zone 2 Heart Rate Chart: All 5 Zones Explained",
             },
             {
                 id: 'zone-2-heart-rate-zones-explained',
@@ -134,7 +134,7 @@ const categoriesStore: Record<string, CategoryData> = {
                 link: '/public/markdown/blogs/zone-2-heart-rate-zones-explained.md',
                 SEO_canonical: "/blogs/zone-2-heart-rate-zones-explained",
                 SEO_description: "All 5 heart rate training zones explained clearly, with real percentages, what each one feels like, and where Zone 2 sits between easy recovery and hard racing effort.",
-                SEO_title: "Zone 2 Heart Rate Zones Explained: All 5 Zones Made Simple",
+                SEO_title: "Heart Rate Zones Explained: All 5 Zones Made Simple",
             },
         ]
     },
