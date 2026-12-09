@@ -380,25 +380,25 @@ export default function ZoneCalculatorForm() {
 
                             {/* Meter Legend & Labels */}
                             <div className="grid grid-cols-5 text-center pt-2 gap-1">
-                                <div className="text-sky-600 font-bold text-[11px] sm:text-xs">
+                                <div className="text-sky-600 font-bold text-xs">
                                     <span>Low</span>
-                                    <span className="block text-[10px] text-base-content/60 font-normal">Warm-up</span>
+                                    <span className="block text-[11px] sm:text-[10px] text-base-content/60 font-normal">Warm-up</span>
                                 </div>
-                                <div className="text-emerald-600 font-bold text-[11px] sm:text-xs">
+                                <div className="text-emerald-600 font-bold text-xs">
                                     <span>Moderate</span>
-                                    <span className="block text-[10px] text-base-content/60 font-normal">Fat Burn</span>
+                                    <span className="block text-[11px] sm:text-[10px] text-base-content/60 font-normal">Fat Burn</span>
                                 </div>
-                                <div className="text-amber-600 font-bold text-[11px] sm:text-xs">
+                                <div className="text-amber-600 font-bold text-xs">
                                     <span>Moderately Hard</span>
-                                    <span className="block text-[10px] text-base-content/60 font-normal">Cardio</span>
+                                    <span className="block text-[11px] sm:text-[10px] text-base-content/60 font-normal">Cardio</span>
                                 </div>
-                                <div className="text-orange-600 font-bold text-[11px] sm:text-xs">
+                                <div className="text-orange-600 font-bold text-xs">
                                     <span>High</span>
-                                    <span className="block text-[10px] text-base-content/60 font-normal">Threshold</span>
+                                    <span className="block text-[11px] sm:text-[10px] text-base-content/60 font-normal">Threshold</span>
                                 </div>
-                                <div className="text-rose-600 font-bold text-[11px] sm:text-xs">
+                                <div className="text-rose-600 font-bold text-xs">
                                     <span>Very High</span>
-                                    <span className="block text-[10px] text-base-content/60 font-normal">Peak</span>
+                                    <span className="block text-[11px] sm:text-[10px] text-base-content/60 font-normal">Peak</span>
                                 </div>
                             </div>
                         </div>
