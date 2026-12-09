@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import ZoneCalculator from '@/components/pages/zone';
 import Vo2MaxCalculator from '@/components/pages/vo2max';
 import {  getCalculatorBySlug } from '@/lib/categoryData';
+import JsonLd from '@/components/JsonLd';
 
 const tools: Record<string, {
   component: React.ComponentType<{ slug: string }>;
@@ -76,8 +77,8 @@ export default async function ToolPage({
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    "name": tool.title.replace(" | FitCalculato", ""),
-    "url": `https://fitcalculato.com/${slug}`,
+    "name": getCalculatorBySlug(slug)?.title ?? tool.title,
+    "url": `https://fitcalculato.com${tool.canonical}`,
     "applicationCategory": "HealthApplication",
     "operatingSystem": "All",
     "offers": {
@@ -90,10 +91,7 @@ export default async function ToolPage({
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      <JsonLd data={jsonLd} />
       <ToolComponent slug={slug} />
     </>
   );

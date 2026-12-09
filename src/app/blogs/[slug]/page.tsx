@@ -3,6 +3,7 @@ import ToolSidebar from '@/components/ui/tool/ToolSidebar';
 import { DynamicHero } from '@/components/categories/dynamic-page';
 import { getAllCategories } from '@/lib/categoryData';
 import { Metadata } from 'next';
+import JsonLd from '@/components/JsonLd';
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -49,8 +50,29 @@ export default async function Page({
         .flatMap((item) => item.relatedBlogs)
         .find((blog) => blog.id === slug);
 
+    const articleJsonLd = blog && {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": blog.title,
+        "description": blog.SEO_description,
+        "image": `https://fitcalculato.com${blog.image}`,
+        "mainEntityOfPage": `https://fitcalculato.com${blog.SEO_canonical}`,
+        "author": {
+            "@type": "Person",
+            "name": "Muhammad Noman Akram",
+            "url": "https://fitcalculato.com/author",
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "FitCalculato",
+            "url": "https://fitcalculato.com",
+            "logo": { "@type": "ImageObject", "url": "https://fitcalculato.com/logo.png" },
+        },
+    };
+
     return (
         <main className="">
+            {articleJsonLd && <JsonLd data={articleJsonLd} />}
 
             <DynamicHero title={blog?.title || ""} description={blog?.excerpt || ""} image={blog?.image || ""} />
             <div className='grid grid-cols-1 md:grid-cols-7 gap-5 p-5 md:p-10 mx-auto'>

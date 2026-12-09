@@ -7,9 +7,31 @@ import { getAllCategories } from "@/lib/categoryData";
 import { AppIcons } from "@/lib/icons";
 
 import type { Metadata } from "next";
+import JsonLd from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
+};
+
+const siteJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://fitcalculato.com/#website",
+      "name": "FitCalculato",
+      "url": "https://fitcalculato.com",
+      "description": "Free Zone 2 heart rate and VO2 max calculators based on published research.",
+      "publisher": { "@id": "https://fitcalculato.com/#organization" },
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://fitcalculato.com/#organization",
+      "name": "FitCalculato",
+      "url": "https://fitcalculato.com",
+      "logo": "https://fitcalculato.com/logo.png",
+    },
+  ],
 };
 
 export default function Home() {
@@ -20,6 +42,7 @@ export default function Home() {
 
   return (
     <main className="pt-18 space-y-20">
+      <JsonLd data={siteJsonLd} />
       {/* ==== Hero section ================================================ */}
       <section className="w-full relative flex flex-col items-center justify-center text-center">
         <div className="max-w-4xl mx-auto flex flex-col items-center gap-5">

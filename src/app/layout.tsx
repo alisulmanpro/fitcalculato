@@ -29,21 +29,6 @@ export const metadata: Metadata = {
   },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "WebApplication",
-  "name": "Fitness Calculator",
-  "url": "https://fitcalculato.com",
-  "applicationCategory": "HealthApplication",
-  "operatingSystem": "All",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD",
-  },
-  "description": "Free Zone 2 heart rate and VO2 max calculators based on published research.",
-};
-
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -64,10 +49,6 @@ export default function RootLayout({
         {children}
         <Footer />
         <CookieBanner />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-        />
       </body>
     </html>
   );
