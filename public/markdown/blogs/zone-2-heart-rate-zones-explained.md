@@ -81,12 +81,10 @@ Most fitness watches, including Garmins, auto-calculate zones but let you manual
 ## **Related Calculators**
 
 * [Zone 2 Heart Rate Calculator](/calculators/zone-2-heart-rate-calculator)  
-* Maximum Heart Rate Calculator  
-* Heart Rate Reserve (Karvonen) Calculator
 
 ## **Related Guides**
 
-* [Zone 2 Heart Rate Guide](/calculators/zone-2-heart-rate-calculator/guide) (cornerstone)  
+* [Zone 2 Heart Rate Guide](/calculators/zone-2-heart-rate-calculator/guide)  
 * [What Is Zone 2 Training](/blogs/what-Is-zone-2-training)  
 * [How to Calculate Zone 2 Heart Rate](/blogs/how-to-calculate-zone-2-heart-rate)  
 * [Zone 2 Heart Rate by Age](/blogs/zone-2-heart-rate-by-age)  

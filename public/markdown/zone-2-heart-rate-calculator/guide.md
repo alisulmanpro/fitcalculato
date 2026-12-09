@@ -1,5 +1,3 @@
-<!-- # **Zone 2 Heart Rate Guide**
-
 Within a few years, Zone 2 training evolved from a niche exercise physiology lab term into a fixture on fitness podcasts. This rapid surge in popularity brings a dual reality: while the public discovers a highly valuable tool, online misinformation frequently distorts the actual science. -->
 
 This guide adheres strictly to evidence-based research. We explore the biological mechanisms of Zone 2 training, its proven physiological benefits, and practical ways to integrate it into your weekly routine. To skip directly to your personal numbers, use our personalized calculator to find your targets in seconds. If you want your personal heart rate numbers, our Zone 2 Heart Rate Calculator will get you there in seconds.
@@ -62,17 +60,12 @@ Use the Zone 2 Heart Rate Calculator to find your personal range, then start wit
 
 ## **Related Calculators**
 
-* Zone 2 Heart Rate Calculator  
-* Maximum Heart Rate Calculator  
-* Heart Rate Reserve (Karvonen) Calculator
+* [Zone 2 Heart Rate Calculator](/calculators/zone-2-heart-rate-calculator)  
 
 ## **Related Guides**
 
-* What Is Zone 2 Training  
-* Zone 2 Heart Rate Chart  
-* How to Calculate Zone 2 Heart Rate  
-* Zone 2 Heart Rate by Age  
-* Zone 2 Training Benefits  
-* Zone 2 Heart Rate for Beginners  
-* Zone 2 Workout Guide  
-* Zone 2 Heart Rate Zones Explained
+* [What Is Zone 2 Training](/blogs/what-Is-zone-2-training)  
+* [Zone 2 Heart Rate Chart](/blogs/zone-2-heart-rate-chart)  
+* [How to Calculate Zone 2 Heart Rate](/blogs/how-to-calculate-zone-2-heart-rate)  
+* [Zone 2 Heart Rate by Age](/blogs/zone-2-heart-rate-by-age)  
+* [Zone 2 Heart Rate Zones Explained](/blogs/zone-2-heart-rate-zones-explained)  
