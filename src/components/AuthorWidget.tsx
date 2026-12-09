@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { FaGithub, FaLinkedin, FaXTwitter } from 'react-icons/fa6';
+import { FaLinkedin } from 'react-icons/fa6';
 
 export default function AuthorWidget() {
   return (
@@ -33,7 +33,7 @@ export default function AuthorWidget() {
 
         {/* Short Bio */}
         <p className="text-base text-gray-700 leading-relaxed max-w-prose">
-          Muhammad Noman Akram is a Medical and Fitness Writer & Researcher with 5+ years of experience in cardiovascular training and health technology. He is a certified endurance...
+          Muhammad Noman Akram builds and maintains FitCalculato&apos;s calculators and writes its guides, working from published research. His LinkedIn profile has his full background.
         </p>
 
         {/* Social Links */}
@@ -46,24 +46,6 @@ export default function AuthorWidget() {
             aria-label="LinkedIn Profile"
           >
             <FaLinkedin className="size-5" />
-          </a>
-          <a
-            href="https://twitter.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn btn-circle btn-sm btn-ghost hover:bg-primary/20 hover:text-primary transition-all duration-300"
-            aria-label="Twitter Profile"
-          >
-            <FaXTwitter className="size-5" />
-          </a>
-          <a
-            href="https://github.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn btn-circle btn-sm btn-ghost hover:bg-primary/20 hover:text-primary transition-all duration-300"
-            aria-label="GitHub Profile"
-          >
-            <FaGithub className="size-5" />
           </a>
         </div>
       </div>

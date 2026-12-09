@@ -5,9 +5,6 @@ import {
   TbMail,
   TbUser,
   TbMessageCircle,
-  TbBrandLinkedin,
-  TbBrandGithub,
-  TbBrandX,
   TbSend,
   TbCheck,
   TbAlertCircle,
@@ -93,37 +90,6 @@ export default function ContactPage() {
             partner with us? Drop us a message and we&apos;ll get back to you
             within 48 hours.
           </p>
-
-          {/* Quick Social Links */}
-          <div className="flex items-center justify-center gap-4 pt-2">
-            <a
-              href="https://linkedin.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-10 h-10 rounded-full bg-white/10 hover:bg-primary/30 border border-white/10 hover:border-primary/50 flex items-center justify-center text-slate-300 hover:text-primary transition-all duration-300"
-              aria-label="LinkedIn"
-            >
-              <TbBrandLinkedin className="size-5" />
-            </a>
-            <a
-              href="https://github.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-10 h-10 rounded-full bg-white/10 hover:bg-primary/30 border border-white/10 hover:border-primary/50 flex items-center justify-center text-slate-300 hover:text-primary transition-all duration-300"
-              aria-label="GitHub"
-            >
-              <TbBrandGithub className="size-5" />
-            </a>
-            <a
-              href="https://twitter.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-10 h-10 rounded-full bg-white/10 hover:bg-primary/30 border border-white/10 hover:border-primary/50 flex items-center justify-center text-slate-300 hover:text-primary transition-all duration-300"
-              aria-label="Twitter / X"
-            >
-              <TbBrandX className="size-5" />
-            </a>
-          </div>
         </div>
       </section>
 
