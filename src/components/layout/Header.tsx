@@ -49,7 +49,7 @@ export default function Header() {
         <nav className="navbar bg-base-100 shadow-sm">
           <div className="navbar-start">
             <div className="dropdown">
-              <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
+              <div tabIndex={0} role="button" aria-label="Open menu" className="btn btn-ghost lg:hidden">
                 <RiMenu2Line />
               </div>
               {/* Mobile Menu */}
@@ -156,7 +156,7 @@ export default function Header() {
           </div>
 
           <div className="navbar-end">
-            <Link href="/explore" className="btn btn-primary">Explore Tools</Link>
+            <Link href="/explore" className="btn btn-primary btn-sm sm:btn-md whitespace-nowrap">Explore Tools</Link>
           </div>
         </nav>
       </header>
