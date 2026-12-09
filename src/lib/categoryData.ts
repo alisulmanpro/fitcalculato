@@ -15,8 +15,8 @@ const categoriesStore: Record<string, CategoryData> = {
                 category: 'cardio-and-endurance',
                 icon: 'TbActivityHeartbeat',
                 top: true,
-                SEO_tilte: "Zone 2 Heart Rate Calculator by Age (Tanaka & Karvonen)",
-                SEO_description: "Calculate your Zone 2 heart rate by age using the Tanaka and Karvonen formulas. See your exact range, learn how to interpret it, and train smarter.",
+                SEO_tilte: "Zone 2 Training Calculator: Find Your Heart Rate Range",
+                SEO_description: "Free Zone 2 training calculator. Get your Zone 2 heart rate range by age with the Tanaka and Karvonen formulas, then learn how to train in it.",
                 SEO_canonical: "/calculators/zone-2-heart-rate-calculator",
                 guide: [
                     {

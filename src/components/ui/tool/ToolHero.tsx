@@ -5,7 +5,7 @@ export default function ToolHero() {
       <div className="flex items-center gap-2 text-on-surface-variant">
         <span className="font-label-sm text-label-sm uppercase tracking-wider text-primary">Cardio Calculators</span>
       </div>
-      <h1 className="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl text-on-background">Zone 2 Heart Rate Calculator: How to Calculate Your Fat-Burning Zone and Actually Use It </h1>
+      <h1 className="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl text-on-background">Zone 2 Training Calculator: Find Your Heart Rate Zone and Actually Use It</h1>
       <Image 
       src="/Gym.jpg" 
       alt="Rack of dumbbells in a gym with a person exercising in the background" 
