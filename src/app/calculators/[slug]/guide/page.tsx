@@ -3,6 +3,7 @@ import ToolSidebar from '@/components/ui/tool/ToolSidebar';
 import { DynamicHero } from '@/components/categories/dynamic-page';
 import type { Metadata } from 'next';
 import { getCalculatorBySlug } from '@/lib/categoryData';
+import { notFound } from 'next/navigation';
 
 export async function generateMetadata({
     params,
@@ -60,9 +61,11 @@ export default async function Page({
     const data = getCalculatorBySlug(slug);
     const guide = data?.guide?.find((item) => item.type === 'main');
 
+    if (!guide) notFound();
+
     return (
         <main>
-            <DynamicHero title={guide?.title || ""} description={guide?.description || ""} image="/guidance.jpg" />
+            <DynamicHero title={guide.title} description={guide.description} image="/guidance.jpg" />
             <div className='grid grid-cols-1 md:grid-cols-7 gap-5 p-5 md:p-10 mx-auto'>
                 <div className="col-span-1 md:col-span-5 flex flex-col gap-6">
                     <MarkdownViewer filePath={`/public/markdown/${slug}/guide.md`} />

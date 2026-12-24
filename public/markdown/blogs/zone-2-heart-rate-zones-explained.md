@@ -38,8 +38,9 @@ Zone 5 cardio is short, explosive, and unsustainable by design. Sprints, VO2max 
 
 This comparison deserves its own section because it causes more mistakes than any other zone mix-up. Zone 2 and Zone 3 sit only 10 percentage points apart on paper, but the physiological experience is genuinely different.
 
-| % of Max HR | 60–70% | 70–80% |
+|   | Zone 2 | Zone 3 |
 | :---- | :---- | :---- |
+| % of Max HR | 60–70% | 70–80% |
 | Breathing | Full sentences, nose breathing | Short sentences, mouth breathing |
 | Primary fuel | Mostly fat | Shifting toward carbohydrate |
 | Sustainable for | 45–90+ minutes | 20–40 minutes |
@@ -85,7 +86,7 @@ Most fitness watches, including Garmins, auto-calculate zones but let you manual
 ## **Related Guides**
 
 * [Zone 2 Heart Rate Guide](/calculators/zone-2-heart-rate-calculator/guide)  
-* [What Is Zone 2 Training](/blogs/what-Is-zone-2-training)  
+* [What Is Zone 2 Training](/blogs/what-is-zone-2-training)  
 * [How to Calculate Zone 2 Heart Rate](/blogs/how-to-calculate-zone-2-heart-rate)  
 * [Zone 2 Heart Rate by Age](/blogs/zone-2-heart-rate-by-age)  
 * [Zone 2 Heart Rate Chart](/blogs/zone-2-heart-rate-chart)  

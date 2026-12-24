@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     description:
       "FitCalculato's privacy policy. Learn how we handle your data — we don't collect personal health data or require accounts.",
     url: "https://fitcalculato.com/privacy",
-    siteName: "Fitness Calculator",
+    siteName: "FitCalculato",
     type: "website",
   },
 };

@@ -1,10 +1,9 @@
-"use client"
-
-import React, { useEffect, useState } from 'react';
+import React from 'react';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import type { Components } from 'react-markdown';
 import rehypeRaw from 'rehype-raw';
+import { markdown } from '@/lib/content.generated';
 import {
     MdHelpOutline,
     MdFunctions,
@@ -188,42 +187,7 @@ const components: Components = {
 };
 
 export default function MarkdownViewer({ filePath }: Props) {
-    const [markdownContent, setMarkdownContent] = useState('');
-    const [error, setError] = useState('');
-
-    useEffect(() => {
-        const loadMarkdown = async () => {
-            try {
-                setError('');
-                setMarkdownContent('');
-
-                // Remove /public from the filesystem-style path
-                // Example:
-                // /public/markdown/blogs/test.md
-                // becomes:
-                // /markdown/blogs/test.md
-                const publicPath = filePath.replace(/^\/public/, '');
-
-                const response = await fetch(publicPath);
-
-                if (!response.ok) {
-                    throw new Error(`Failed to fetch markdown: ${response.status}`);
-                }
-
-                const text = await response.text();
-
-                setMarkdownContent(text);
-
-            } catch (error) {
-                console.error('Error loading markdown:', error);
-                setError(`Markdown file not found at: ${filePath}`);
-            }
-        };
-
-        if (filePath) {
-            loadMarkdown();
-        }
-    }, [filePath]);
+    const markdownContent = markdown[filePath] ?? '';
 
     // Separate main content and FAQs if FAQs section exists
     const faqMatch = markdownContent.split(/##\s+(?:Frequently Asked Questions|FAQs)/i);

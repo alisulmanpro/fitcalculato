@@ -12,5 +12,5 @@ export default {
 	...config,
 	// `pnpm run build` runs the OpenNext build, so OpenNext must call Next.js
 	// directly here. Its default (the build script) would call itself forever.
-	buildCommand: "pnpm exec next build",
+	buildCommand: "pnpm run content && pnpm exec next build",
 };

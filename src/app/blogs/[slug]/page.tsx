@@ -4,6 +4,7 @@ import { DynamicHero } from '@/components/categories/dynamic-page';
 import { getAllCategories } from '@/lib/categoryData';
 import { Metadata } from 'next';
 import JsonLd from '@/components/JsonLd';
+import { notFound, permanentRedirect } from 'next/navigation';
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -34,7 +35,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
             title: blog.title,
             description: blog.excerpt,
             url: `https://fitcalculato.com${blog.SEO_canonical}`,
-            siteName: 'Fitness Calculator',
+            siteName: 'FitCalculato',
             type: 'article',
         },
     };
@@ -50,7 +51,17 @@ export default async function Page({
         .flatMap((item) => item.relatedBlogs)
         .find((blog) => blog.id === slug);
 
-    const articleJsonLd = blog && {
+    if (!blog) {
+        // Old links used a capital letter (/blogs/what-Is-zone-2-training).
+        // This can't be a next.config redirect: those ignore case and would loop.
+        const lowerSlug = slug.toLowerCase();
+        if (lowerSlug !== slug && categoryData.some((item) => item.relatedBlogs.some((b) => b.id === lowerSlug))) {
+            permanentRedirect(`/blogs/${lowerSlug}`);
+        }
+        notFound();
+    }
+
+    const articleJsonLd = {
         "@context": "https://schema.org",
         "@type": "Article",
         "headline": blog.title,
@@ -72,12 +83,12 @@ export default async function Page({
 
     return (
         <main className="">
-            {articleJsonLd && <JsonLd data={articleJsonLd} />}
+            <JsonLd data={articleJsonLd} />
 
-            <DynamicHero title={blog?.title || ""} description={blog?.excerpt || ""} image={blog?.image || ""} />
+            <DynamicHero title={blog.title} description={blog.excerpt} image={blog.image} />
             <div className='grid grid-cols-1 md:grid-cols-7 gap-5 p-5 md:p-10 mx-auto'>
                 <div className="col-span-1 md:col-span-5 flex flex-col gap-6">
-                    <MarkdownViewer filePath={blog?.link || ""} />
+                    <MarkdownViewer filePath={blog.link} />
                 </div>
                 <div className="col-span-1 md:col-span-2">
                     <div className="sticky top-20">

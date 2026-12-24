@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     description:
       "Free Zone 2 heart rate and VO2 max calculators based on published research, with step-by-step guides.",
     url: "https://fitcalculato.com",
-    siteName: "Fitness Calculator",
+    siteName: "FitCalculato",
     type: "website",
   },
 };

@@ -3,15 +3,15 @@ import ContactPageClient from "./ContactPageClient";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/contact" },
-  title: "Contact Us | FitCalculators",
+  title: "Contact Us | FitCalculato",
   description:
-    "Get in touch with the FitCalculators team. Submit questions, bug reports, feature requests, or partnership inquiries. We respond within 48 hours.",
+    "Get in touch with the FitCalculato team. Submit questions, bug reports, feature requests, or partnership inquiries. We respond within 48 hours.",
   openGraph: {
-    title: "Contact Us | FitCalculators",
+    title: "Contact Us | FitCalculato",
     description:
-      "Get in touch with the FitCalculators team. Submit questions, bug reports, feature requests, or partnership inquiries.",
+      "Get in touch with the FitCalculato team. Submit questions, bug reports, feature requests, or partnership inquiries.",
     url: "https://fitcalculato.com/contact",
-    siteName: "FitCalculators",
+    siteName: "FitCalculato",
     type: "website",
   },
 };
