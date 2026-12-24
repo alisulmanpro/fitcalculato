@@ -12,8 +12,9 @@ In heart rate terms, that translates to roughly 60% to 70% of your estimated max
 
 Heart rate zones exist on a spectrum, and Zone 2 only makes sense next to its neighbors.
 
-| Zone 1 | 50–60% | Very easy, recovery pace | Active recovery, warm-up |
+| Zone | % of max HR | How it feels | Used for |
 | :---- | :---- | :---- | :---- |
+| Zone 1 | 50–60% | Very easy, recovery pace | Active recovery, warm-up |
 | Zone 2 | 60–70% | Comfortably hard, conversational | Aerobic base, endurance |
 | Zone 3 | 70–80% | Moderately hard, "grey zone" | Tempo work, often overused by accident |
 

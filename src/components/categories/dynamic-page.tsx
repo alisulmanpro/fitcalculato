@@ -3,8 +3,6 @@ import Image from "next/image"
 import Link from "next/link"
 import { IoMdArrowForward } from "react-icons/io"
 import { LuFlaskConical } from "react-icons/lu"
-import { MdOutlineFactCheck } from "react-icons/md"
-import { VscVerified } from "react-icons/vsc"
 import { titleCase } from "title-case"
 
 const DynamicHero = ({ title, description, image }: { title: string, description: string, image: string }) => {
@@ -17,23 +15,12 @@ const DynamicHero = ({ title, description, image }: { title: string, description
                 <div className="max-w-3xl w-full space-y-5">
                     <div className="badge text-lime-800 bg-lime-50 font-bold shadow">
                         <LuFlaskConical />
-                        Clinically Backed & Physiology-Driven
+                        Formulas shown, sources cited
                     </div>
                     <h1 className="text-5xl text-white font-bold font-times">{titleCase(title.split("-").join(" "))}</h1>
                     <p className="text-white">
                         {description}
                     </p>
-                    <div className="absolute bottom-5 left-0 right-0 flex items-center justify-center gap-5 text-slate-300 ">
-                        <div className="flex items-center gap-1">
-                            <VscVerified />
-                            <span className="tracking-widest text-xs font-medium">NIH GUIDELINES</span>
-                        </div>
-                        <span>•</span>
-                        <div className="flex items-center gap-1">
-                            <MdOutlineFactCheck />
-                            <span className="tracking-widest text-xs font-medium">WHO STANDARDS</span>
-                        </div>
-                    </div>
                 </div>
             </div>
         </section>
@@ -96,7 +83,6 @@ const StaticTopic = () => {
                             (thermic effect of food) and preserves lean muscle mass during
                             reduction phases, which in turn sustains basal metabolic rate.
                         </p>
-                        <button className="btn btn-primary w-fit">Read Clinical Review</button>
                     </div>
 
                     <div className="relative">

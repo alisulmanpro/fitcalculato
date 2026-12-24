@@ -14,25 +14,25 @@ Two formulas do the heavy lifting here. Most calculators, including this one, co
 
 ### 1. Maximum Heart Rate (Tanaka Formula)
 
-$$ \text{Maximum Heart Rate} = 208 - (0.7 \times \text{Age}) $$
+> Maximum heart rate = 208 − (0.7 × age)
 
-This formula comes from a 2001 meta-analysis of 351 studies covering more than 18,000 people, published in the ***Journal of the American College of Cardiology***. It replaced the older "220 minus age" rule, which was never based on a formal study and tends to overestimate max heart rate in older adults.
+This formula comes from a 2001 meta-analysis of 351 studies covering more than 18,000 people, published in the ***Journal of the American College of Cardiology***. It replaced the older "220 minus age" rule, which was never based on a formal study and tends to underestimate max heart rate in older adults.
 
 The Tanaka equation still carries a margin of error of about ±10 bpm, because genetics, training history, and even medication affect an individual max heart rate. It is a strong estimate, not a lab result.
 
 ### 2. Zone 2 Heart Rate Range
 
-$$ \text{Zone 2 Lower Bound} = \text{Max HR} \times 0.60 $$
-
-$$ \text{Zone 2 Upper Bound} = \text{Max HR} \times 0.70 $$
+> Zone 2 lower bound = max HR × 0.60
+>
+> Zone 2 upper bound = max HR × 0.70
 
 Zone 2 represents **60–70% of maximum heart rate** within the standard five-zone training model favored by coaches, sports scientists, and wearable brands. This intensity roughly corresponds to the **first lactate threshold (LT1)**, where the body clears lactate at the same rate it produces it and relies mostly on fat for fuel.
 
 ### 3. Karvonen Formula (Heart Rate Reserve Method)
 
-$$ \text{Heart Rate Reserve (HRR)} = \text{Max HR} - \text{Resting HR} $$
-
-$$ \text{Target Heart Rate} = (\text{HRR} \times \text{Intensity}\%) + \text{Resting HR} $$
+> Heart rate reserve (HRR) = max HR − resting HR
+>
+> Target heart rate = (HRR × intensity %) + resting HR
 
 Developed by Finnish physiologist **Martti Karvonen in 1957**, this method accounts for your fitness level, not just your age. Two 40-year-olds with the same max heart rate can have very different Zone 2 ranges if one has a resting heart rate of 50 bpm and the other has 75 bpm.
 
@@ -44,11 +44,11 @@ The Karvonen method is the one the [**American College of Sports Medicine (ACSM)
 
 You can do this by hand in under a minute. Here is the step-by-step walkthrough:
 
-**Step 1: Find your estimated max heart rate.** Subtract 0.7 times your age from 208. For example, a 35-year-old gets $208 - (0.7 \times 35) = 183.5$, rounded to **184 BPM**.
+**Step 1: Find your estimated max heart rate.** Subtract 0.7 times your age from 208. For example, a 35-year-old gets 208 − (0.7 × 35) = 183.5, rounded to **184 BPM**.
 
-**Step 2: Multiply by 0.60 and 0.70.** $184 \times 0.60 = 110\text{ BPM}$ and $184 \times 0.70 = 129\text{ BPM}$. That 35-year-old's Zone 2 range is roughly **110–129 BPM**.
+**Step 2: Multiply by 0.60 and 0.70.** 184 × 0.60 = 110 BPM and 184 × 0.70 = 129 BPM. That 35-year-old's Zone 2 range is roughly **110–129 BPM**.
 
-**Step 3 (Optional, for more accuracy): Add resting heart rate.** If that same person has a resting heart rate of 60 BPM, their heart rate reserve is $184 - 60 = 124$. Zone 2 on the Karvonen scale (50–60% HRR) works out to: $(124 \times 0.50) + 60 = \mathbf{122\text{ BPM}}$ and $(124 \times 0.60) + 60 = \mathbf{134\text{ BPM}}$. Notice the Karvonen number runs slightly higher because it rewards better cardiovascular fitness.
+**Step 3 (Optional, for more accuracy): Add resting heart rate.** If that same person has a resting heart rate of 60 BPM, their heart rate reserve is 184 − 60 = 124. Zone 2 on the Karvonen scale (50–60% HRR) works out to: (124 × 0.50) + 60 = **122 BPM** and (124 × 0.60) + 60 = **134 BPM**. The Karvonen number runs higher because it adds your resting heart rate back in.
 
 **Step 4: Confirm with the Talk Test.** Formulas get you in the right neighborhood. Your breathing confirms you have arrived. If you can hold a full conversation without gasping between sentences, you are in Zone 2. If you can only manage single words, dial it back.
 
@@ -86,7 +86,7 @@ The heart rate math does not change by activity. The pace, wattage, or incline n
 It is roughly 60% to 70% of your estimated maximum heart rate. Using the Tanaka formula, subtract 0.7 times your age from 208 to get your max heart rate, then multiply that number by 0.60 and 0.70 to get your personal range.
 
 ### How do I calculate Zone 2 heart rate?
-Calculate your max heart rate with $208 - (0.7 \times \text{age})$, then take 60% and 70% of that number. For a more personalized target, use the Karvonen formula, which includes your resting heart rate.
+Calculate your max heart rate with 208 − (0.7 × age), then take 60% and 70% of that number. For a more personalized target, use the Karvonen formula, which includes your resting heart rate.
 
 ### How do I find my Zone 2 heart rate without a calculator?
 Use the talk test. Exercise at a pace where you can speak in full sentences comfortably without gasping for breath. That intensity lines up with Zone 2 for most healthy adults.

@@ -2,8 +2,9 @@
 
 Every heart rate zone system relies on the same core principle: a percentage of your maximum heart rate. Five zones is the standard most coaches, wearables, and sports scientists use.
 
-| Zone 1 | 50–60% | Very light, easy breathing | Recovery, warm-up, cool-down |
+| Zone | % of max HR | How it feels | Used for |
 | :---- | :---- | :---- | :---- |
+| Zone 1 | 50–60% | Very light, easy breathing | Recovery, warm-up, cool-down |
 | **Zone 2** | **60–70%** | **Comfortable, conversational** | **Aerobic base, fat metabolism, endurance** |
 | Zone 3 | 70–80% | Moderately hard, borderline breathless | Tempo work, often overused by accident |
 | Zone 4 | 80–90% | Hard, short sentences only | Lactate threshold, race-pace effort |
@@ -15,8 +16,9 @@ Zone 2 sits right in the middle of the "easy" end of the chart, but it is not Zo
 
 As your max heart rate naturally declines over time, your Zone 2 range shifts with it. Here is a condensed version using the Tanaka formula, 208 − (0.7 × age).
 
-| 20 | 116–136 bpm |
+| Age | Zone 2 (60–70% of max HR) |
 | :---- | :---- |
+| 20 | 116–136 bpm |
 | 30 | 112–131 bpm |
 | 40 | 108–126 bpm |
 | 50 | 104–121 bpm |
@@ -31,8 +33,9 @@ Age alone does not capture fitness level. Two 40-year-olds can have genuinely di
 
 For a 40-year-old (max HR of 180), here is how the Zone 2 range shifts based on resting heart rate:
 
-| 50 bpm | 115–128 bpm |
+| Resting heart rate | Zone 2 at age 40 (50–60% of reserve) |
 | :---- | :---- |
+| 50 bpm | 115–128 bpm |
 | 60 bpm | 120–132 bpm |
 | 70 bpm | 125–136 bpm |
 | 80 bpm | 130–140 bpm |
@@ -74,7 +77,7 @@ A chart on a screen does not train you. Here is how to put it to work.
 ## **Related Guides**
 
 * [Zone 2 Heart Rate Guide](/calculators/zone-2-heart-rate-calculator/guide)  
-* [What Is Zone 2 Training](/blogs/what-Is-zone-2-training)  
+* [What Is Zone 2 Training](/blogs/what-is-zone-2-training)  
 * [How to Calculate Zone 2 Heart Rate](/blogs/how-to-calculate-zone-2-heart-rate)  
 * [Zone 2 Heart Rate by Age](/blogs/zone-2-heart-rate-by-age)  
 * [Zone 2 Heart Rate Zones Explained](/blogs/zone-2-heart-rate-zones-explained)  

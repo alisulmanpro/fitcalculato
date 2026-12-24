@@ -14,7 +14,7 @@ Pehle check karein ke saare SEO PRs merge hain aur live site deploy ho chuki hai
    - `https://fitcalculato.com/calculators/vo2-max-calculator`
    - `https://fitcalculato.com/calculators/zone-2-heart-rate-calculator/guide`
    - `https://fitcalculato.com/calculators/vo2-max-calculator/guide`
-   - paanchon articles: `/blogs/how-to-calculate-zone-2-heart-rate`, `/blogs/what-Is-zone-2-training`, `/blogs/zone-2-heart-rate-by-age`, `/blogs/zone-2-heart-rate-chart`, `/blogs/zone-2-heart-rate-zones-explained`
+   - paanchon articles: `/blogs/how-to-calculate-zone-2-heart-rate`, `/blogs/what-is-zone-2-training`, `/blogs/zone-2-heart-rate-by-age`, `/blogs/zone-2-heart-rate-chart`, `/blogs/zone-2-heart-rate-zones-explained`
 4. **Purani errors par "Validate fix" dabayein.** Left menu: **Pages** (Indexing). Agar neeche koi masla likha ho to us par click karke **Validate fix** dabayein:
    - "Duplicate, Google chose different canonical than user" ya "Alternate page with proper canonical tag" (purana masla: saare pages homepage ki taraf bhejte thay)
    - "Not found (404)" (toote hue links)

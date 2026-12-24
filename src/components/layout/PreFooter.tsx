@@ -1,9 +1,7 @@
-"use client"
-import { useRouter } from "next/navigation"
+import Link from "next/link"
 import { LuMail } from "react-icons/lu"
 
 const PreFooter = () => {
-    const router = useRouter()
     return (
         <section className="w-full pb-24 max-w-12xl mx-auto px-4 lg:px-10">
             <div
@@ -22,12 +20,12 @@ const PreFooter = () => {
                         Our team is here to help you
                         navigate your fitness journey with absolute precision.
                     </p>
-                    <button
-                        className="bg-[#1C2333] text-base-100 h-12 px-8 rounded-full hover:bg-slate-500 transition-colors shadow-md flex items-center gap-2 cursor-pointer"
-                        onClick={() => router.push('/contact')}>
+                    <Link
+                        href="/contact"
+                        className="bg-[#1C2333] text-base-100 h-12 px-8 rounded-full hover:bg-slate-500 transition-colors shadow-md flex items-center gap-2">
                         Contact Us
                         <LuMail className="text-[20px]" />
-                    </button>
+                    </Link>
                 </div>
             </div>
         </section>

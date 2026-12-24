@@ -64,7 +64,7 @@ Use the Zone 2 Heart Rate Calculator to find your personal range, then start wit
 
 ## **Related Guides**
 
-* [What Is Zone 2 Training](/blogs/what-Is-zone-2-training)  
+* [What Is Zone 2 Training](/blogs/what-is-zone-2-training)  
 * [Zone 2 Heart Rate Chart](/blogs/zone-2-heart-rate-chart)  
 * [How to Calculate Zone 2 Heart Rate](/blogs/how-to-calculate-zone-2-heart-rate)  
 * [Zone 2 Heart Rate by Age](/blogs/zone-2-heart-rate-by-age)  
