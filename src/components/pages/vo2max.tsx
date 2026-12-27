@@ -19,7 +19,7 @@ export default function Vo2MaxCalculator({ slug }: { slug: string }) {
           <div className="bg-base-200 border border-base-300 rounded-xl p-5 space-y-4">
             <p className="text-base-content/90 leading-relaxed text-sm md:text-base">
               If you've ever seen a "VO2 Max" number pop up on your Apple Watch, Garmin, or Whoop and wondered what it actually means, you're not alone. It's one of the most searched fitness metrics online, and for good reason. VO2 max is the single number that tells you how efficiently your heart, lungs, and muscles work together under maximum effort. <br />
-              Our <b>VO2 max calculator</b> gives you a fast, evidence-based estimate of your cardiorespiratory fitness using a validated non-exercise or Cooper test formula, so you don't need a lab, a mask, or a treadmill to get a useful starting number.<br />
+              Our <b>VO2 max calculator</b> gives you a fast, evidence-based estimate of your cardiorespiratory fitness using the published heart rate ratio formula (Uth et al., 2004), so you don't need a lab, a mask, or a treadmill to get a useful starting number.<br />
               Below, you'll find the formula behind the calculator, a step-by-step breakdown of how to calculate VO2 max yourself, and guidance on interpreting your score against normative charts for your age and sex.
             </p>
           </div>

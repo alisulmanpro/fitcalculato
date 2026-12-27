@@ -28,7 +28,7 @@ export default function AuthorWidget() {
           </h3>
         </Link>
         <p className="text-sm font-semibold text-primary m-0 p-0">
-          Health & Fitness Data Specialist & Lead Developer at FitCalculators
+          Health & Fitness Data Specialist & Lead Developer at FitCalculato
         </p>
 
         {/* Short Bio */}

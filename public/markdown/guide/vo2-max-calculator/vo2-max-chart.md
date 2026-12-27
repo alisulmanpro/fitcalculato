@@ -7,8 +7,9 @@ If you don't have a number yet, run yours through the VO2 Max Calculator first, 
 
 The table below shows average VO2 max scores for men across six age brackets, based on normative data drawn from large-scale fitness testing studies.
 
-| 20–29 | Below 38 | 38–43 | 44–51 | 52–56 | 57–62 | Above 62 |
+| Age | Poor | Fair | Average | Good | Excellent | Superior |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 20–29 | Below 38 | 38–43 | 44–51 | 52–56 | 57–62 | Above 62 |
 | 30–39 | Below 34 | 34–39 | 40–47 | 48–51 | 52–56 | Above 56 |
 | 40–49 | Below 30 | 30–35 | 36–43 | 44–47 | 48–52 | Above 52 |
 | 50–59 | Below 25 | 25–31 | 32–39 | 40–43 | 44–48 | Above 48 |
@@ -19,8 +20,9 @@ The table below shows average VO2 max scores for men across six age brackets, ba
 
 Women's VO2 max scores generally run 15–20% lower than men's at the same age and fitness level, largely due to differences in average heart size, haemoglobin levels, and lean muscle percentage. That gap is physiological, not a fitness gap; comparing a woman's score against the men's chart above will always understate how fit she actually is.
 
-| 20–29 | Below 28 | 28–33 | 34–40 | 41–44 | 45–49 | Above 49 |
+| Age | Poor | Fair | Average | Good | Excellent | Superior |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 20–29 | Below 28 | 28–33 | 34–40 | 41–44 | 45–49 | Above 49 |
 | 30–39 | Below 25 | 25–30 | 31–36 | 37–40 | 41–45 | Above 45 |
 | 40–49 | Below 22 | 22–27 | 28–33 | 34–37 | 38–42 | Above 42 |
 | 50–59 | Below 19 | 19–23 | 24–29 | 30–33 | 34–38 | Above 38 |

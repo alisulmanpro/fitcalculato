@@ -4,7 +4,16 @@ import type { Metadata } from "next";
 import { getAllCalculators } from "@/lib/categoryData";
 
 export const metadata: Metadata = {
+  title: "All Fitness Calculators | FitCalculato",
+  description: "Browse every free FitCalculato tool, including the Zone 2 heart rate calculator and the VO2 max calculator. No sign-up needed.",
   alternates: { canonical: "/explore" },
+  openGraph: {
+    title: "All Fitness Calculators | FitCalculato",
+    description: "Browse every free FitCalculato tool, including the Zone 2 heart rate calculator and the VO2 max calculator. No sign-up needed.",
+    url: "/explore",
+    siteName: "FitCalculato",
+    type: "website",
+  },
 };
 
 export default function ExplorePage() {

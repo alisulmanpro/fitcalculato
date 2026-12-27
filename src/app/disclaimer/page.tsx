@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     description:
       "Important medical disclaimer for FitCalculato's fitness and health calculators. Our tools are for informational purposes only.",
     url: "https://fitcalculato.com/disclaimer",
-    siteName: "Fitness Calculator",
+    siteName: "FitCalculato",
     type: "website",
   },
 };

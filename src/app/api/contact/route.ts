@@ -10,7 +10,7 @@ function getResendClient() {
 /**
  * Resend requires a verified domain to send to addresses other than your account email.
  * Production (domain verified at resend.com/domains):
- *   RESEND_FROM_EMAIL=FitCalculators Contact <info@fitcalculato.com>
+ *   RESEND_FROM_EMAIL=FitCalculato Contact <info@fitcalculato.com>
  *   CONTACT_RECIPIENT_EMAIL=info@fitcalculato.com
  *
  * Local testing before domain verification:
@@ -26,7 +26,7 @@ function getEmailConfig() {
     return {
       from:
         process.env.RESEND_FROM_EMAIL ??
-        "FitCalculators Contact <onboarding@resend.dev>",
+        "FitCalculato Contact <onboarding@resend.dev>",
       to:
         process.env.CONTACT_RECIPIENT_EMAIL ??
         process.env.RESEND_ACCOUNT_EMAIL ??
@@ -37,7 +37,7 @@ function getEmailConfig() {
   return {
     from:
       process.env.RESEND_FROM_EMAIL ??
-      "FitCalculators Contact <info@fitcalculato.com>",
+      "FitCalculato Contact <info@fitcalculato.com>",
     to: process.env.CONTACT_RECIPIENT_EMAIL ?? "info@fitcalculato.com",
   };
 }
@@ -99,7 +99,7 @@ export async function POST(req: NextRequest) {
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>New Contact Message – FitCalculators</title>
+  <title>New Contact Message – FitCalculato</title>
   <style>
     body { margin: 0; padding: 0; background-color: #f1f5f9; font-family: 'Segoe UI', Arial, sans-serif; }
     .wrapper { max-width: 600px; margin: 40px auto; background: #ffffff; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 24px rgba(0,0,0,0.08); }
@@ -123,7 +123,7 @@ export async function POST(req: NextRequest) {
 <body>
   <div class="wrapper">
     <div class="header">
-      <div class="header-logo">FitCalculators</div>
+      <div class="header-logo">FitCalculato</div>
       <h1>New Contact Message</h1>
       <p>Someone reached out via the contact form</p>
     </div>
@@ -161,7 +161,7 @@ export async function POST(req: NextRequest) {
 
     <div class="footer">
       <p>This message was sent via the contact form on <a href="https://fitcalculato.com">fitcalculato.com</a></p>
-      <p style="margin-top:6px;">© ${new Date().getFullYear()} FitCalculators · All rights reserved</p>
+      <p style="margin-top:6px;">© ${new Date().getFullYear()} FitCalculato · All rights reserved</p>
     </div>
   </div>
 </body>

@@ -4,7 +4,7 @@
 
 If you've ever seen a "VO2 Max" number pop up on your Apple Watch, Garmin, or Whoop and wondered what it actually means, you're not alone. It's one of the most searched fitness metrics online, and for good reason. VO2 max is the single number that tells you how efficiently your heart, lungs, and muscles work together under maximum effort.
 
-Our VO2 max calculator gives you a fast, evidence-based estimate of your cardiorespiratory fitness using a validated non-exercise or Cooper test formula, so you don't need a lab, a mask, or a treadmill to get a useful starting number.
+Our VO2 max calculator gives you a fast, evidence-based estimate of your cardiorespiratory fitness using the published heart rate ratio formula (Uth et al., 2004), so you don't need a lab, a mask, or a treadmill to get a useful starting number.
 
 Below, you'll find the formula behind the calculator, a step-by-step breakdown of how to calculate VO2 max yourself, and guidance on interpreting your score against normative charts for your age and sex. -->
 
@@ -32,7 +32,7 @@ VO2 max (ml/kg/min) \= (Distance in meters − 504.9) ÷ 44.73
 
 VO2 max (ml/kg/min) \= 15.3 × (HRmax ÷ HRrest)
 
-Our calculator blends the inputs you provide age, sex, resting heart rate, and activity level or your Cooper test distance if you have it, to generate the most accurate estimate possible without lab equipment.
+Our calculator uses the heart rate ratio method. It estimates your maximum heart rate from your age with the Tanaka formula, then combines it with your resting heart rate. If you already have a VO2 max from a lab, a watch or a Cooper test, you can enter that number instead.
 
 ## **How to Calculate Your VO2 Max**
 
@@ -64,7 +64,7 @@ For most people chasing a baseline number and tracking improvement month to mont
 
 A raw number means little without context. A VO2 max of 42 ml/kg/min is unremarkable for a 25-year-old man but excellent for a 60-year-old man. Age and sex both shift the bar significantly, since men typically test 15 to 20 percent higher than women of the same age, largely due to differences in hemoglobin concentration, heart size relative to body weight, and lean mass percentage.
 
-The chart below reflects approximate median (50th percentile) VO2 max values by age and sex, based on normative data from the Cooper Institute's long-running Aerobics Center Longitudinal Study and reproduced in **ACSM's** exercise testing guidelines.
+The chart below reflects approximate median (50th percentile) VO2 max values by age and sex, from the [FRIEND registry (Kaminsky et al., 2015)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4919021), which measured 7,783 treadmill tests in US adults aged 20–79. A 2022 update of the registry reported somewhat lower treadmill values.
 
 | Age Group | Men (Average, ml/kg/min) | Women (Average, ml/kg/min) |
 | ----- | ----- | ----- |

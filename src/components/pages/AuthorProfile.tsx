@@ -55,7 +55,7 @@ export default function AuthorProfile() {
                   </h1>
                 </div>
                 <p className="text-sm font-semibold tracking-wide uppercase text-accent">
-                  Health &amp; Fitness Data Specialist &amp; Lead Developer at FitCalculators
+                  Health &amp; Fitness Data Specialist &amp; Lead Developer at FitCalculato
                 </p>
               </div>
 

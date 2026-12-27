@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     description:
       "Terms & Conditions for using FitCalculato's free fitness and health calculators.",
     url: "https://fitcalculato.com/terms",
-    siteName: "Fitness Calculator",
+    siteName: "FitCalculato",
     type: "website",
   },
 };

@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: "FAQs - Frequently Asked Questions | FitCalculato",
     description: "Answers to common questions about FitCalculato fitness calculators, methodology, accuracy, and data privacy.",
     url: "https://fitcalculato.com/faqs",
-    siteName: "Fitness Calculator",
+    siteName: "FitCalculato",
     type: "website",
   },
 };

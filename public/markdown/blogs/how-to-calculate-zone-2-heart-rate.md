@@ -9,7 +9,7 @@ Zone 2 sits at roughly **60% to 70% of your maximum heart rate**. That percentag
 
 You cannot calculate Zone 2 heart rate without this number first. Three formulas dominate:
 
-**Fox Formula (1971):** Max HR \= 220 − Age. The oldest and most recognizable method, but it was never based on a formal research study. It tends to overestimate max heart rate in older adults and underestimate it in younger ones.
+**Fox Formula (1971):** Max HR \= 220 − Age. The oldest and most recognizable method, but it was never based on a formal research study. Compared with Tanaka, it reads higher before age 40 and lower after it, so it tends to underestimate max heart rate in older adults.
 
 **Tanaka Formula (2001):** Max HR \= 208 − (0.7 × Age). Built from a meta-analysis of over 18,000 people and published in the ***Journal of the American College of Cardiology***. This is the formula most modern calculators, including ours, use by default.
 
@@ -37,12 +37,13 @@ Zone 2 Target \= (HRR × 0.50 to 0.60) \+ Resting HR
 
 **Worked example, age 40, resting HR of 55:** HRR \= 180 − 55 \= 125\. Lower bound \= (125 × 0.50) \+ 55 \= 118\. Upper bound \= (125 × 0.60) \+ 55 \= 130\. Zone 2 range \= **118–130 bpm**
 
-Notice this range runs higher than the simple percentage method. A lower resting heart rate usually signals better cardiovascular fitness, and the Karvonen formula rewards that with a higher sustainable ceiling.
+Notice this range runs higher than the simple percentage method. That is because Karvonen adds your resting heart rate back in. With the same max heart rate, a lower resting heart rate gives a slightly lower Zone 2 range, not a higher one.
 
 ## **Zone 2 Heart Rate by Age (Quick Reference)**
 
-| 25 | 191 bpm | 114–134 bpm |
+| Age | Max HR (Tanaka) | Zone 2 (60–70%) |
 | :---- | :---- | :---- |
+| 25 | 191 bpm | 115–134 bpm |
 | 35 | 184 bpm | 110–129 bpm |
 | 45 | 177 bpm | 106–124 bpm |
 | 55 | 170 bpm | 102–119 bpm |
@@ -80,7 +81,7 @@ Beyond the number on your wrist, two checks confirm you are there: you can hold 
 ## **Related Guides**
 
 * [Zone 2 Heart Rate Guide](/calculators/zone-2-heart-rate-calculator/guide)  
-* [What Is Zone 2 Training](/blogs/what-Is-zone-2-training)  
+* [What Is Zone 2 Training](/blogs/what-is-zone-2-training)  
 * [Zone 2 Heart Rate Chart](/blogs/zone-2-heart-rate-chart)  
 * [Zone 2 Heart Rate by Age](/blogs/zone-2-heart-rate-by-age)  
 * [Zone 2 Heart Rate Zones Explained](/blogs/zone-2-heart-rate-zones-explained)  
