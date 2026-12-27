@@ -33,7 +33,7 @@ export default function PrivacyPolicyPage() {
     <main className="grow w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-8 md:py-12">
       <div className={`max-w-4xl mx-auto ${typographyStyles}`}>
         <h1>Privacy Policy</h1>
-      <p>Last updated: July 16, 2026</p>
+      <p>Last updated: December 27, 2026</p>
       <p>This Privacy Policy describes Our policies and procedures on the collection, use and disclosure of Your information when You use the Service and tells You about Your privacy rights and how the law protects You.</p>
       <p>We use Your Personal Data to provide and improve the Service. By using the Service, You agree to the collection and use of information in accordance with this Privacy Policy. This Privacy Policy has been created with the help of the <a href="https://www.termsfeed.com/privacy-policy-generator/" target="_blank">Privacy Policy Generator</a>.</p>
       <h2>Interpretation and Definitions</h2>
@@ -123,6 +123,15 @@ export default function PrivacyPolicyPage() {
         </li>
       </ul>
       <p>For more information about the cookies we use and your choices regarding cookies, please visit our Cookies Policy or the Cookies section of Our Privacy Policy.</p>
+      <h3 id="advertising">Advertising and Google AdSense</h3>
+      <p>We use Google AdSense, an advertising service provided by Google. Its code loads on the pages of this Website and may show ads.</p>
+      <ul>
+        <li>Third-party vendors, including Google, use cookies to serve ads based on Your previous visits to this Website or other websites.</li>
+        <li>Google&apos;s use of advertising cookies enables it and its partners to serve ads to You based on Your visits to this Website and/or other sites on the Internet.</li>
+        <li>You may opt out of personalized advertising by visiting <a href="https://adssettings.google.com" target="_blank" rel="noopener">Google Ads Settings</a>. You can also opt out of some third-party vendors&apos; use of cookies for personalized advertising at <a href="https://www.aboutads.info" target="_blank" rel="noopener">www.aboutads.info</a>.</li>
+      </ul>
+      <p>To learn how Google uses information from sites that use its services, read <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use our services</a>.</p>
+      <p>The age, heart rate and other numbers You type into Our calculators are processed in Your browser. We do not send them to Our servers or store them.</p>
       <h3>Use of Your Personal Data</h3>
       <p>The Company may use Personal Data for the following purposes:</p>
       <ul>
